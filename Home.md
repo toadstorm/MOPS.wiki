@@ -21,7 +21,7 @@ On Windows, the separator to use between paths is `;`. On OSX and Linux, use `:`
 The following is a list of all MOPs nodes you can use. For detailed help per-parameter, consult the internal Help page for each node. These links are just for a general usage overview.
 
 ### Generators ###
-MOPs Instancer - Creates and arranges copies of things.
+[MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/MOPs-Instancer) - Creates and arranges copies of things.
 MOPs Explode - Breaks the individual faces of a polygon into MOPs packed primitives.
 MOPs Subdivider - Divides and rotates polygon faces.
 MOPs Sweep Spline - Turns curves (splines) into polygons, with many output options.
