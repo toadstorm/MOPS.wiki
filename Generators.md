@@ -1,1 +1,1 @@
-[mops_instancer]: ##MOPs Instancer##
+##MOPs Instancer##
