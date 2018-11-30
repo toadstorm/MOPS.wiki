@@ -94,6 +94,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Extract Attributes]() - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
 
+[MOPs Index From Attribute]() - Converts any point attribute (such as `f@mops_falloff`) into `i@mops_index`, suitable for use as the Template Points for a MOPs Instancer.
+
 [MOPs Neighbors]() - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
 
 [MOPs Orient Curve]() - Creates an orientation frame for the points along a curve using MOPs Parallel Transport, with additional twisting controls.
