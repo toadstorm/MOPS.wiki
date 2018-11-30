@@ -35,44 +35,75 @@ Generators create geometry, either polygons or packed primitives ("instances").
 Falloffs create or modify the `f@mops_falloff` point attribute, which modulate the effects of Modifiers (and some Generators) downstream.
 
 [MOPs Audio Falloff]() - Uses defined frequency bands of an audio file to create falloff from sound.
+
 [MOPs Combine Falloffs]() - Composites the falloff attributes of two nodes together.
+
 [MOPs Falloff From Attribute]() - Remaps an existing attribute (such as `i@id`) into falloff.
+
 [MOPs Noise Falloff]() - Uses various noise patterns to generate falloff.
+
 [MOPs Object Falloff]() - Uses a source SOP (points, geometry, or a volume) to create falloff.
+
 [MOPs Plain Falloff]() - Generates a single falloff amount to apply evenly.
+
 [MOPs Remap Falloff]() - Remaps an existing falloff value using range and ramp controls.
+
 [MOPs Shape Falloff]() - Uses a primitive shape to generate falloff.
+
 [MOPs Spline Falloff]() - Uses a source spline to create falloff, similar to Object Falloff.
+
 [MOPs Spread Falloff]() - Generates an animatable "spreading" falloff effect from source points or attributes.
+
 [MOPs Texture Falloff]() - Remaps a projected texture map into falloff.
+
 [MOPs Transform Falloff]() - A transform handle that can be used to modify the transform of most other Falloff nodes.
 
 ### Modifiers ###
 Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Aim]() - Aims packed primitives towards goal positions.
+
 [MOPs Color Modifier]() - Applies a color ramp based on falloff.
+
 [MOPs Curl Modifier]() - Applies curl noise to the position and/or orientation of objects.
+
 [MOPs Delay]() - Applies a delay (time-shift) effect to various transform or timing properties of objects.
+
 [MOPs Flocking]() - Uses the "boids" flocking algorithm to simulate simple crowd behavior.
+
 [MOPs Mesh Flow]() - Generates useful orientation frames on a polygon mesh for use with MOPs Move Along Mesh.
+
 [MOPs Move Along Mesh]() - Pushes objects along a polygon surface.
+
 [MOPs Move Along Spline]() - Pushes objects along one or more splines (curves).
+
 [MOPs Randomize]() - Randomizes transforms and other properties of MOPs packed primitives.
+
 [MOPs Relax Modifier]() - Pushes objects apart to try to resolve overlaps.
+
 [MOPs Spring Modifier]() - Applies simple spring forces (Hooke's Law) to transforms of MOPs packed primitives.
+
 [MOPs Transform Modifier]() - Transforms MOPs packed primitives, similar to the Transform SOP.
 
 ### Tools ###
 These are miscellaneous tools, some of which are low-level nodes intended for use by TDs to create their own new MOPs operators. 
 
 [MOPs Apply Attributes]() - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
+
 [MOPs Convert]() - Converts geometry or standard packed primitives into MOPs-compatible packed primitives, with all the necessary point attributes.
+
 [MOPs Extract Attributes]() - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
+
 [MOPs Neighbors]() - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
+
 [MOPs Orient Curve]() - Creates an orientation frame for the points along a curve using MOPs Parallel Transport, with additional twisting controls.
+
 [MOPs Parallel Transport]() - Uses the Parallel Transport algorithm to generate normal, tangent and binormal vectors from an input spline.
+
 [MOPs Preview Falloff]() - Previews the `f@mops_falloff` attribute using colored sprites.
+
 [MOPs Reorient]() - Allows the local rotation axes of MOPs packed primitives to be changed without unpacking or changing the visible orientation.
+
 [MOPs Set Sequence Time]() - Changes the frame index of Packed Disk Sequences or Packed Alembics that were generated via the MOPs Instancer.
+
 [MOPs Visualize Frame]() - Visualizes the "up", "normal", and "side" axes of any points with an "orient" attribute.
