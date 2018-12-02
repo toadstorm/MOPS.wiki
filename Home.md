@@ -34,7 +34,7 @@ Generators create geometry, either polygons or packed primitives ("instances").
 ### Falloffs ###
 Falloffs create or modify the `f@mops_falloff` point attribute, which modulate the effects of Modifiers (and some Generators) downstream.
 
-[MOPs Audio Falloff]() - Uses defined frequency bands of an audio file to create falloff from sound.
+[MOPs Audio Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-audio-falloff) - Uses defined frequency bands of an audio file to create falloff from sound.
 
 [MOPs Combine Falloffs]() - Composites the falloff attributes of two nodes together.
 
