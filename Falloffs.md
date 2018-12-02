@@ -1,0 +1,8 @@
+## Audio Falloff
+The Audio Falloff node breaks an audio file apart into "bands" based on specified frequencies, optionally filters each band, then outputs the amplitude of each band as a falloff attribute. The **input** `mops_falloff` attribute of the input objects determines which band each object is associated with. For example, if you have four bands defined, by default any input objects with a `mops_falloff` value between 0 and 0.25 will have their resulting `mops_falloff` be set to the output of band 0, while objects with a `mops_falloff` value between 0.25 and 0.50 will have their `mops_falloff` be determined by band 1, and so on. To modify this mapping, use a Remap Falloff node upstream of the Audio Falloff.
+
+You can preview each band's audio output using the "Preview Band" button associated with each Band in the multiparm block.
+
+The filtering controls under the Processing tab are identical to the CHOPs they're named after (Envelope, Filter, Trigger, Lag, and Area). You can use these to modify the output signal for the bands as a whole; for example, the Filter can be used to smooth out differences in amplitude over time.
+
+Some audio files play nicer with Houdini than others. WAV files are reliable but huge. Most MP3's seem to work, but some of the more exotic codecs out there may result in the audio cutting off early, or not reading at all. If you can't get a signal at all, try hitting the "Original" Audio Preview button and see if the waveform of your audio appears in the Time Slider. If nothing shows up, you might want to try saving your audio file using a different codec.
