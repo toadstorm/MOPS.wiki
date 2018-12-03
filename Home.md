@@ -36,27 +36,27 @@ Falloffs create or modify the `f@mops_falloff` point attribute, which modulate t
 
 [MOPs Audio Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-audio-falloff) - Uses defined frequency bands of an audio file to create falloff from sound.
 
-[MOPs Combine Falloffs]() - Composites the falloff attributes of two nodes together.
+[MOPs Combine Falloffs](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-combine-falloffs) - Composites the falloff attributes of two nodes together.
 
-[MOPs Falloff From Attribute]() - Remaps an existing attribute (such as `i@id`) into falloff.
+[MOPs Falloff From Attribute](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-falloff-from-attribute) - Remaps an existing attribute (such as `i@id`) into falloff.
 
-[MOPs Noise Falloff]() - Uses various noise patterns to generate falloff.
+[MOPs Noise Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-noise-falloff) - Uses various noise patterns to generate falloff.
 
-[MOPs Object Falloff]() - Uses a source SOP (points, geometry, or a volume) to create falloff.
+[MOPs Object Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-object-falloff) - Uses a source SOP (points, geometry, or a volume) to create falloff.
 
-[MOPs Plain Falloff]() - Generates a single falloff amount to apply evenly.
+[MOPs Plain Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-plain-falloff) - Generates a single falloff amount to apply evenly.
 
-[MOPs Remap Falloff]() - Remaps an existing falloff value using range and ramp controls.
+[MOPs Remap Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-remap-falloff) - Remaps an existing falloff value using range and ramp controls.
 
-[MOPs Shape Falloff]() - Uses a primitive shape to generate falloff.
+[MOPs Shape Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-shape-falloff) - Uses a primitive shape to generate falloff.
 
-[MOPs Spline Falloff]() - Uses a source spline to create falloff, similar to Object Falloff.
+[MOPs Spline Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-spline-falloff) - Uses a source spline to create falloff, similar to Object Falloff.
 
-[MOPs Spread Falloff]() - Generates an animatable "spreading" falloff effect from source points or attributes.
+[MOPs Spread Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-spread-falloff) - Generates an animatable "spreading" falloff effect from source points or attributes.
 
-[MOPs Texture Falloff]() - Remaps a projected texture map into falloff.
+[MOPs Texture Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-texture-falloff) - Remaps a projected texture map into falloff.
 
-[MOPs Transform Falloff]() - A transform handle that can be used to modify the transform of most other Falloff nodes.
+[MOPs Transform Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-transform-falloff) - A transform handle that can be used to modify the transform of most other Falloff nodes.
 
 ### Modifiers ###
 Modifiers change transformations or other properties of MOPs packed primitives.
