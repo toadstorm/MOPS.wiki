@@ -17,6 +17,8 @@ On Windows, the separator to use between paths is `;`. On OSX and Linux, use `:`
 `HOUDINI_PATH = $MOPS:&`
 3. Start Houdini and hit the "+" button on the right of your shelf tabs. From the Shelves menu, you should see a shelf named "MOPs". Enable it. That's it! You're ready to go. If you don't see any MOPs nodes, try jumping into a Geometry network.
 
+**Note**: Don't install MOPs inside an existing Houdini scanned directory (such as /documents/houdinixx.x). This may cause problems with shelves and other tools.
+
 ## NODE LIST ##
 The following is a list of all MOPs nodes you can use. For detailed help per-parameter, consult the internal Help page for each node. These links are just for a general usage overview.
 
