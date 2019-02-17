@@ -73,11 +73,11 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Flocking]() - Uses the "boids" flocking algorithm to simulate simple crowd behavior.
 
-[MOPs Mesh Flow]() - Generates useful orientation frames on a polygon mesh for use with MOPs Move Along Mesh.
-
 [MOPs Move Along Mesh]() - Pushes objects along a polygon surface.
 
 [MOPs Move Along Spline]() - Pushes objects along one or more splines (curves).
+
+[MOPs Orient Mesh]() - Generates useful orientation frames on a polygon mesh for use with MOPs Move Along Mesh.
 
 [MOPs Randomize]() - Randomizes transforms and other properties of MOPs packed primitives.
 
@@ -99,6 +99,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 [MOPs Index From Attribute]() - Converts any point attribute (such as `f@mops_falloff`) into `i@mops_index`, suitable for use as the Template Points for a MOPs Instancer.
 
 [MOPs Neighbors]() - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
+
+[MOPs Noise Patterns]() - Create vector or scalar noise from a variety of noise functions.
 
 [MOPs Orient Curve]() - Creates an orientation frame for the points along a curve using MOPs Parallel Transport, with additional twisting controls.
 
