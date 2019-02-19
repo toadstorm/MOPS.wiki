@@ -11,5 +11,7 @@ If instancing onto objects, you can use the Copy Attributes parameter to copy ob
 Since the primitives created by the Instancer are typically standard Packed Primitives, you can use them in Packed RBD simulations as-is. If you have multiple streams of primitives, you can use the Name Start Number and ID Start Number options under the Sorting tab to ensure that your objects all have unique `s@name` attributes for simulation.
 
 ## MOPs Subdivider ##
+The MOPs Subdivider subdivides, extrudes and rotates polygon faces based on the f@mops_falloff point attribute. A falloff value of 1.0 means that the associated primitive will subdivide the exact number of times as the Max Subdivisions parameter. The Extrude Strength controls the peak distance of each extrusion, and the Falloff Exponent controls how far each extrusion goes compared to the last.
+
 
 ## MOPs Sweep Spline ##
