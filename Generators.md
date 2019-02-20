@@ -21,3 +21,4 @@ The MOPs Subdivider subdivides, extrudes and rotates polygon faces based on the 
 
 
 ## MOPs Sweep Spline ##
+MOPs Sweep Spline is an easy way to generate polygon tubes from a backbone polyline and a polygonal cross-section. It has controls to twist and taper the generated tube, and creates normalized UVs for you automatically.
