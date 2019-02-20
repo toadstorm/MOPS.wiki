@@ -1,5 +1,5 @@
 ## MOPs Audio Falloff
-https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/audio_falloff.gif
+![audio falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/audio_falloff.gif)
 
 The Audio Falloff node breaks an audio file apart into "bands" based on specified frequencies, optionally filters each band, then outputs the amplitude of each band as a falloff attribute. The **input** `mops_falloff` attribute of the input objects determines which band each object is associated with. For example, if you have four bands defined, by default any input objects with a `mops_falloff` value between 0 and 0.25 will have their resulting `mops_falloff` be set to the output of band 0, while objects with a `mops_falloff` value between 0.25 and 0.50 will have their `mops_falloff` be determined by band 1, and so on. To modify this mapping, use a Remap Falloff node upstream of the Audio Falloff.
 
@@ -10,14 +10,14 @@ The filtering controls under the Processing tab are identical to the CHOPs they'
 Some audio files play nicer with Houdini than others. WAV files are reliable but huge. Most MP3's seem to work, but some of the more exotic codecs out there may result in the audio cutting off early, or not reading at all. If you can't get a signal at all, try hitting the "Original" Audio Preview button and see if the waveform of your audio appears in the Time Slider. If nothing shows up, you might want to try saving your audio file using a different codec.
 
 ## MOPs Combine Falloff
-https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/combine_falloffs.gif
+![combine falloffs](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/combine_falloffs.gif)
 
 This operator composites the `mops_falloff` point attributes from inputs A and B. The Blend Modes are similar to blend modes from compositing, there the Blend Strength is a bias blending between the output of the compositing operation and the original A input.
 
 Most Falloff nodes contain a MOPs Combine Falloff node inside them, to allow various Falloffs to easily be composited onto one another. You can use this node to do more specific compositing operations, or in the capacity of a custom Falloff node you're designing yourself.
 
 ## MOPs Falloff From Attribute
-https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_attribute.gif
+![falloff from attribute](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_attribute.gif)
 
 This operator remaps any point attribute into `mops_falloff`, based on a minimum and maximum. By default it will find the min/max of the `i@id` attribute and remap it to `mops_falloff`, but you can use any point attribute. If "Auto Range" is enabled, you may want to delete the Reference Frame expression and provide a static frame to base the minimum and maximum values from, or you may get unexpected results. The above example is using an attribute defined in a Point Wrangle as `@attr = (i@id + @Frame) % @numpt;`
 
