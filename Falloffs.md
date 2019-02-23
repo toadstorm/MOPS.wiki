@@ -53,7 +53,7 @@ This operator uses primitive shapes, such as linear gradients, spheres, and cube
 Similar to the MOPs Object Falloff, but specifically for splines (curves). Falloff by default is based on the distance to the spline, but by changing the Mode parameter, you can also have the resulting noise multiplied against the relative position along the curve, or simply set to the relative position of the nearest point on the curve. For example, if a point is nearest the beginning of the curve, it will be set to the left side of the ramp (value=0), and if a point is nearest the end of the curve, it will be set to the right side of the ramp (value=1).
 
 ## MOPs Spread Falloff
-https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_spread.gif
+![spread falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_spread.gif)
 
 The Spread Falloff allows you to procedurally animate a "spreading" or growth-like effect over the input points, based on the chosen "Start Points". You can define the Start Points using point numbers, an ad-hoc group mask, a set of points connected to the second input of the Spread Falloff, or a given point attribute with a defined minimum threshold value.
 
