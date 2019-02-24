@@ -62,7 +62,11 @@ If you're spreading Falloff over a mesh, try using the "Connectivity" option for
 The "Falloff Width" is a sort of fade applied to the edges of your spreading falloff. If you want the falloff to completely spread across your surface, set the "Spread" parameter to be about 1.0 + Falloff Width. That is, the default Falloff Width of 0.2 means that to completely spread a `mops_falloff` value of 1.0 over the entire surface, you'll need to animate the Spread parameter to about 1.2.
 
 ## MOPs Texture Falloff
+![texture falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_texture.gif)
+
 This node projects a texture onto the incoming points, and remaps the luminance (brightness) of the texture into a `mops_falloff` value. You can choose to use incoming `uv` attributes for the lookup position, or to create a new projection as needed.
 
 ## MOPs Transform Falloff
-This node can be used with some of the other Falloff nodes in order to transform the results in space. This is handy if you want several Falloff nodes to animate in unison, without having to manually match their transform channels to each other. Falloff nodes that accept MOPs Transform Falloff will have an input marked as "Falloff Transforms". Current nodes that accept a Transform Falloff include the Object Falloff, Shape Falloff, and Noise Falloff nodes.
+https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_transform.gif
+
+This node can be used with some of the other Falloff nodes in order to transform the results in space. This is handy if you want several Falloff nodes to animate in unison, without having to manually match their transform channels to each other. Falloff nodes that accept MOPs Transform Falloff will have an input marked as "Falloff Transforms". Current nodes that accept a Transform Falloff include the Object Falloff, Shape Falloff, and Noise Falloff nodes. The above example is using two Shape Falloff nodes, one in Linear mode and the other in Spherical mode, animated by the same Transform Falloff.
