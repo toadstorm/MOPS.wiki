@@ -67,6 +67,6 @@ The "Falloff Width" is a sort of fade applied to the edges of your spreading fal
 This node projects a texture onto the incoming points, and remaps the luminance (brightness) of the texture into a `mops_falloff` value. You can choose to use incoming `uv` attributes for the lookup position, or to create a new projection as needed.
 
 ## MOPs Transform Falloff
-https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_transform.gif
+![falloff transform](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_transform.gif)
 
 This node can be used with some of the other Falloff nodes in order to transform the results in space. This is handy if you want several Falloff nodes to animate in unison, without having to manually match their transform channels to each other. Falloff nodes that accept MOPs Transform Falloff will have an input marked as "Falloff Transforms". Current nodes that accept a Transform Falloff include the Object Falloff, Shape Falloff, and Noise Falloff nodes. The above example is using two Shape Falloff nodes, one in Linear mode and the other in Spherical mode, animated by the same Transform Falloff.
