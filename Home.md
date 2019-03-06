@@ -66,11 +66,11 @@ Falloffs create or modify the `f@mops_falloff` point attribute, which modulate t
 ### Modifiers ###
 Modifiers change transformations or other properties of MOPs packed primitives.
 
-[MOPs Aim]() - Aims packed primitives towards goal positions.
+[MOPs Aim](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-aim) - Aims packed primitives towards goal positions.
 
-[MOPs Color Modifier]() - Applies a color ramp based on falloff.
+[MOPs Color Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-color) - Applies a color ramp based on falloff.
 
-[MOPs Curl Modifier]() - Applies curl noise to the position and/or orientation of objects.
+[MOPs Curl Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curl-modifier) - Applies curl noise to the position and/or orientation of objects.
 
 [MOPs Delay]() - Applies a delay (time-shift) effect to various transform or timing properties of objects.
 
