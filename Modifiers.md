@@ -22,6 +22,8 @@ If you're using Advect mode and you want the attributes of your copies to update
 
 MOPs Delay offsets existing animation of instances in time, based on the `@mops_falloff` attribute. Higher falloff values mean a longer delay, with a falloff of 1 equivalent to a delay (in seconds) of the Delay Amount parameter. You can delay both the transforms of instances, or the timing of Packed Disk Sequences / Packed Alembics created via a MOPs Instancer if Do Sequence Delay is checked.
 
+MOPs Delay is technically a solver, so if you see unexpected results, try hitting the "Reset Simulation" button to force the simulation to reload.
+
 ## MOPs Move Along Mesh
 ![move along mesh](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/move_along_mesh.gif)
 
