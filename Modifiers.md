@@ -32,3 +32,12 @@ MOPs Move Along Mesh works in two phases: first, it attaches instances to the me
 The Aim Weight is similar to the same parameter in MOPs Curl Modifier; it determines how quickly an instance orients itself to the direction of motion. A value of 1.0 means each instance will immediately snap to its direction of motion on each timestep.
 
 If your instances start crowding each other you can try to enable Relaxation, but this can be tricky on surfaces with very high curvature. In these situations you may need to implement some other kind of filtering, or consider using POPs or POP Grains with a self-repulsive force and then using MOPs Apply Attributes to snap your instances to the particle sim.
+
+## MOPs Move Along Spline
+![move along spline](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/move_along_spline.gif)
+
+MOPs Move Along Spline moves objects along a path. There are a few presets available in the Tab menu to set up your instances to move as a group, or to simply distribute themselves evenly along the path. There's options for wrapping from the end of the path to the start, so you can get easy looping motion. 
+
+Move Along Spline has similar "attach" and "animation" steps as the Move Along Mesh modifier. In the Attach step, you can attach instances to the curve based on attributes, based on their proximity to the curve, or just based on an even distribution. You can even attach to multiple splines per-instance via a point attribute on the instances. The Offset controls determine how much of the original distance between each instance's starting position and the "attach" position is maintained.
+
+The "Animation" step allows you to either procedurally move instances along the curve based on the Goal parameter, or push the instances per timestep in a solver. The Solver mode allows you to additionally create trails that emit from each instance.
