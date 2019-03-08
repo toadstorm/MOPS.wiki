@@ -41,3 +41,15 @@ MOPs Move Along Spline moves objects along a path. There are a few presets avail
 Move Along Spline has similar "attach" and "animation" steps as the Move Along Mesh modifier. In the Attach step, you can attach instances to the curve based on attributes, based on their proximity to the curve, or just based on an even distribution. You can even attach to multiple splines per-instance via a point attribute on the instances. The Offset controls determine how much of the original distance between each instance's starting position and the "attach" position is maintained.
 
 The "Animation" step allows you to either procedurally move instances along the curve based on the Goal parameter, or push the instances per timestep in a solver. The Solver mode allows you to additionally create trails that emit from each instance.
+
+## MOPs Orient Mesh
+![orient mesh](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/orient_mesh.gif)
+
+MOPs Orient Mesh computes orientation frames on input geometry. It's a little like the Polyframe SOP, but with some fancier options. This node is best used to prepare meshes before using them in the MOPs Move Along Mesh SOP.
+
+For easy "swirling" movement over a mesh, try setting the Compute Method to "N and Up" and enable "Cross Up Vector". This will "wrap" the yellow up vector along the surface of the mesh. You can optionally add curl noise to get more swirly behavior, or enable blurring to soften rough patches.
+
+## MOPs Randomize
+![randomize](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/randomize.gif)
+
+MOPs Randomize adds randomness to the transforms (translate, rotate, scale) of your instances. It can also randomize the `@mops_falloff` attribute. The existing `@mops_falloff` attribute, if enabled, will affect the amount of randomness applied. You can tweak the amount of randomness per-axis, if you want to spin your instances around randomly over a single axis, for example.
