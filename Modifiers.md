@@ -45,7 +45,7 @@ The "Animation" step allows you to either procedurally move instances along the 
 ## MOPs Orient Mesh
 ![orient mesh](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/orient_mesh.gif)
 
-MOPs Orient Mesh computes orientation frames on input geometry. It's a little like the Polyframe SOP, but with some fancier options. This node is best used to prepare meshes before using them in the MOPs Move Along Mesh SOP.
+MOPs Orient Mesh computes orientation frames on input geometry. It's a little like the Polyframe SOP, but with some fancier options. This node is best used to prepare meshes before using them in the MOPs Move Along Mesh SOP. The visualized yellow vector is the "up" vector, which is used as the direction of motion for MOPs Move Along Mesh.
 
 For easy "swirling" movement over a mesh, try setting the Compute Method to "N and Up" and enable "Cross Up Vector". This will "wrap" the yellow up vector along the surface of the mesh. You can optionally add curl noise to get more swirly behavior, or enable blurring to soften rough patches.
 
