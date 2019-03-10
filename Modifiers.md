@@ -53,3 +53,8 @@ For easy "swirling" movement over a mesh, try setting the Compute Method to "N a
 ![randomize](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/randomize.gif)
 
 MOPs Randomize adds randomness to the transforms (translate, rotate, scale) of your instances. It can also randomize the `@mops_falloff` attribute. The existing `@mops_falloff` attribute, if enabled, will affect the amount of randomness applied. You can tweak the amount of randomness per-axis, if you want to spin your instances around randomly over a single axis, for example.
+
+## MOPs Relax
+![relax](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/relax.gif)
+
+MOPs Relax applies a "relaxation" algorithm on incoming instances to spread them apart and prevent overlaps. You can optionally provide a surface for the instances to stick to so that they don't end up flying off into space. Relaxation is fairly quick in 2D space (relaxing along a surface or a 2D plane), but even though there's an option to relax in 3D space, be warned that it can be *incredibly* slow.
