@@ -86,9 +86,9 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Relax Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-relax) - Pushes objects apart to try to resolve overlaps.
 
-[MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring) - Applies simple spring forces (Hooke's Law) to transforms of MOPs packed primitives.
+[MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier) - Applies simple spring forces (Hooke's Law) to transforms of MOPs packed primitives.
 
-[MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform) - Transforms MOPs packed primitives, similar to the Transform SOP.
+[MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform-modifier) - Transforms MOPs packed primitives, similar to the Transform SOP.
 
 ### Tools ###
 These are miscellaneous tools, some of which are low-level nodes intended for use by TDs to create their own new MOPs operators. 
