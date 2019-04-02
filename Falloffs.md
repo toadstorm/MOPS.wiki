@@ -1,3 +1,7 @@
+Falloff nodes set the `f@mops_falloff` point attribute, which governs how almost all MOPs Modifiers affect MOPs primitives. A value of 1.0 means the full transformation is applied, whereas a value of 0.0 means that the given primitive will not be affected at all.
+
+Falloff preview is handled through Houdini's internal viewport GL shader, which can visualize the point color attribute on packed primitives by coloring the entire primitive. This visualization only works in Houdini 17.0.498 and beyond; it will crash the viewport in earlier versions. If you are working in an earlier version of Houdini, you will be forced to use a visualizer that uses sprites instead. It's advised to use the Disable Falloff Preview shelf tool once you're done tweaking your Falloffs, which will remove this coloration / sprite conversion entirely from all Falloff nodes in your SOP network.
+
 ## MOPs Audio Falloff
 ![audio falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/audio_falloff.gif)
 
