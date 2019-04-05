@@ -1,3 +1,5 @@
+Modifiers make changes to the transforms or other properties of packed primitives. They're commonly used to animate or otherwise manipulate objects in intuitive ways. If you need more control over primitives than what the built-in Modifiers give you, try using [Tools](https://github.com/toadstorm/MOPS/wiki/Tools) nodes to get the exact result you're looking for.
+
 ## MOPs Aim
 ![mops aim](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/aim.gif)
 
