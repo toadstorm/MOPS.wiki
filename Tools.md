@@ -25,4 +25,4 @@ MOPs Convert has no way of knowing how you want the local axes of your new piece
 ## MOPs Extract Attributes
 ![extract attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/extract_attributes.gif)
 
-MOPs Extract Attributes is the complement to Apply Attributes. Extract Attributes takes the intrinsic attributes that define a packed primitive's transform matrix, and writes them out as typical Houdini template point attributes (`v@N`, `v@up`, `p@orient`, `v@scale`, `v@pivot`) that you can use with a Copy to Points SOP or the like.
+MOPs Extract Attributes is the complement to Apply Attributes. Extract Attributes takes the intrinsic attributes that define a packed primitive's transform matrix, and writes them out as typical Houdini template point attributes (`v@N`, `v@up`, `p@orient`, `v@scale`, `v@pivot`) that you can use with a Copy to Points SOP or the like. The above example is extracting the intrinsics from the pig heads, and the result is plugged in as the Template Points for a Copy to Points SOP that's copying the red arrows.
