@@ -93,13 +93,13 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 ### Tools ###
 These are miscellaneous tools, some of which are low-level nodes intended for use by TDs to create their own new MOPs operators. 
 
-[MOPs Apply Attributes]() - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
+[MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
 
-[MOPs Convert]() - Converts geometry or standard packed primitives into MOPs-compatible packed primitives, with all the necessary point attributes.
+[MOPs Convert](https://github.com/toadstorm/MOPS/wiki/Tools#mops-convert) - Converts geometry or standard packed primitives into MOPs-compatible packed primitives, with all the necessary point attributes.
 
-[MOPs Extract Attributes]() - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
+[MOPs Extract Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-extract-attributes) - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
 
-[MOPs Index From Attribute]() - Converts any point attribute (such as `f@mops_falloff`) into `i@mops_index`, suitable for use as the Template Points for a MOPs Instancer.
+[MOPs Index From Attribute](https://github.com/toadstorm/MOPS/wiki/Tools#mops-index-from-attribute) - Converts any point attribute (such as `f@mops_falloff`) into `i@mops_index`, suitable for use as the Template Points for a MOPs Instancer.
 
 [MOPs Neighbors]() - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
 
