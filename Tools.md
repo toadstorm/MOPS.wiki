@@ -26,3 +26,8 @@ MOPs Convert has no way of knowing how you want the local axes of your new piece
 ![extract attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/extract_attributes.gif)
 
 MOPs Extract Attributes is the complement to Apply Attributes. Extract Attributes takes the intrinsic attributes that define a packed primitive's transform matrix, and writes them out as typical Houdini template point attributes (`v@N`, `v@up`, `p@orient`, `v@scale`, `v@pivot`) that you can use with a Copy to Points SOP or the like. The above example is extracting the intrinsics from the pig heads, and the result is plugged in as the Template Points for a Copy to Points SOP that's copying the red arrows.
+
+## MOPs Index From Attribute
+![index from attribute](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/index_from_attribute.gif)
+
+MOPs Index From Attribute creates a point attribute `i@mops_index` that the MOPs Instancer will use by default to determine what instances to place on different points if the "Indexing Mode" of the MOPs Instancer is set to "Point Attribute." It creates this index from any existing attribute via remapping it to a given minimum and maximum range. The defaults remap the `f@mops_falloff` attribute to a range of index integers from 0 to 3. The above example shows seven different instances being copied to points on a line that have an animated falloff generating a `i@mops_index` attribute via this node.
