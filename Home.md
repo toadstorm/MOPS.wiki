@@ -25,7 +25,7 @@ See [Basics](Basics) for an overview of what MOPs does and how it works.
 ## NODE LIST ##
 The following is a list of all MOPs nodes you can use. For detailed help per-parameter, consult the internal Help page for each node. These links are just for a general usage overview.
 
-### Generators ###
+### [Generators](https://github.com/toadstorm/MOPS/wiki/Generators) ###
 Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Explode](https://github.com/toadstorm/MOPS/wiki/Generators#mops-explode) - Breaks the individual faces of a polygon into MOPs packed primitives.
@@ -36,7 +36,7 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Sweep Spline](https://github.com/toadstorm/MOPS/wiki/Generators#mops-sweep-spline) - Turns curves (splines) into polygons, with many output options.
 
-### Falloffs ###
+### [Falloffs](https://github.com/toadstorm/MOPS/wiki/Falloffs) ###
 Falloffs create or modify the `f@mops_falloff` point attribute, which modulate the effects of Modifiers (and some Generators) downstream.
 
 [MOPs Audio Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-audio-falloff) - Uses defined frequency bands of an audio file to create falloff from sound.
@@ -63,7 +63,7 @@ Falloffs create or modify the `f@mops_falloff` point attribute, which modulate t
 
 [MOPs Transform Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-transform-falloff) - A transform handle that can be used to modify the transform of most other Falloff nodes.
 
-### Modifiers ###
+### [Modifiers](https://github.com/toadstorm/MOPS/wiki/Modifiers) ###
 Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Aim](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-aim) - Aims packed primitives towards goal positions.
@@ -90,7 +90,7 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform-modifier) - Transforms MOPs packed primitives, similar to the Transform SOP.
 
-### Tools ###
+### [Tools](https://github.com/toadstorm/MOPS/wiki/Tools) ###
 These are miscellaneous tools, some of which are low-level nodes intended for use by TDs to create their own new MOPs operators. 
 
 [MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
