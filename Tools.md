@@ -21,3 +21,8 @@ If Copy Attributes is enabled, you can also copy any point attributes from the s
 MOPs Convert "converts" regular Houdini geometry or packed primitives into MOPs packed primitives by packing if necessary and then adding a few handy attributes that MOPs expects, like `f@mops_falloff`, `i@id` and `v@rest`. It can create either standard packed primitives or packed fragments (recommended when your pieces are all different, such as post-shattering). If you don't already have a `s@name` primitive attribute to decide what input primitives are packed into each primitive, MOPs will turn each separate polygon shell into its own packed primitive.
 
 MOPs Convert has no way of knowing how you want the local axes of your new pieces to be oriented, so if you're trying to make fractured pieces move "outwards" like the above example, you'll want to use [MOPs Reorient](https://github.com/toadstorm/MOPS/wiki/Tools#mops-reorient) on the generated pieces, using the original mesh as the second input.
+
+## MOPs Extract Attributes
+![extract attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/extract_attributes.gif)
+
+MOPs Extract Attributes is the complement to Apply Attributes. Extract Attributes takes the intrinsic attributes that define a packed primitive's transform matrix, and writes them out as typical Houdini template point attributes (`v@N`, `v@up`, `p@orient`, `v@scale`, `v@pivot`) that you can use with a Copy to Points SOP or the like.
