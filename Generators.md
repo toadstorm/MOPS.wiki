@@ -1,7 +1,7 @@
 ## MOPs Explode ##
 ![MOPs Explode](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_explode.gif)
 
-MOPs Explode converts primitives (faces) of a polygonal object into its own packed fragment. Each fragment is oriented according to the input geometry's normal and up vectors (these vectors can be manually overridden). If the orientation isn't ideal, you can always use MOPs Reorient to change their local orientations without actually rotating them. If you don't want every single primitive to be its own packed fragment, you can either use a primitive attribute or K-means clustering to break the object into larger chunks.
+MOPs Explode converts primitives (faces) of a polygonal object into its own packed fragment. Each fragment is oriented according to the input geometry's normal and up vectors (these vectors can be manually overridden). If the orientation isn't ideal, you can always use MOPs Reorient to change their local orientations without actually rotating them. If you don't want every single primitive to be its own packed fragment, you can either use an integer primitive attribute or K-means clustering to break the object into larger chunks.
 
 ## MOPs Instancer ##
 ![MOPs Instancer](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_instancer.gif)
