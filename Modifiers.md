@@ -13,6 +13,8 @@ The MOPs Color Modifier simply assigns colors from a ramp based on the value of 
 ## MOPs Curl Modifier
 ![curl noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/curl.gif)
 
+*Note:* This node is being replaced by the MOPs Noise Modifier.
+
 MOPs Curl Modifier pushes instances around based on a curl noise field. Curl noise is great for approximating liquid-like or gaseous-like effects because it's inherently non-divergent; meaning, the noise field itself doesn't self-intersect. In Simple mode, instances are just procedurally moved around by adding the value of the curl noise to `@P`. In Advect mode, instances are pushed along the noise field over time, like a solver. You can generate trails from the motion of your objects only in Advect mode.
 
 The Aim Weight determines how quickly your objects rotate to match their direction of motion. The default value of 0.1 is a good starting point so that objects have a little momentum. Higher values will quickly snap your objects to the direction of motion.
@@ -43,6 +45,15 @@ MOPs Move Along Spline moves objects along a path. There are a few presets avail
 Move Along Spline has similar "attach" and "animation" steps as the Move Along Mesh modifier. In the Attach step, you can attach instances to the curve based on attributes, based on their proximity to the curve, or just based on an even distribution. You can even attach to multiple splines per-instance via a point attribute on the instances. The Offset controls determine how much of the original distance between each instance's starting position and the "attach" position is maintained.
 
 The "Animation" step allows you to either procedurally move instances along the curve based on the Goal parameter, or push the instances per timestep in a solver. The Solver mode allows you to additionally create trails that emit from each instance.
+
+## MOPs Noise Modifier
+![noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/noise.gif)
+
+The MOPs Noise Modifier pushes points or packed primitives around based on a variety of different noise fields. In Simple mode, instances are just procedurally moved around by adding the value of the curl noise to `@P`. In Advect mode, instances are pushed along the noise field over time, like a solver. You can generate trails from the motion of your objects only in Advect mode.
+
+The Aim Weight determines how quickly your objects rotate to match their direction of motion. The default value of 0.1 is a good starting point so that objects have a little momentum. Higher values will quickly snap your objects to the direction of motion.
+
+If you're using Advect mode and you want the attributes of your copies to update over time, add those attributes to the "Update Attributes" parameter under Solver Settings. By default this will update `@mops_falloff` so that you can animate it before applying the curl noise.
 
 ## MOPs Orient Mesh
 ![orient mesh](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/orient_mesh.gif)
