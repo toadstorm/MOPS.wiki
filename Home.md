@@ -80,6 +80,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Move Along Spline](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-spline) - Pushes objects along one or more splines (curves).
 
+[MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier) - Applies several kinds of noise to the position and/or orientation of input objects.
+
 [MOPs Orient Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-orient-mesh) - Generates useful orientation frames on a polygon mesh for use with MOPs Move Along Mesh.
 
 [MOPs Randomize](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-randomize) - Randomizes transforms and other properties of MOPs packed primitives.
