@@ -31,3 +31,8 @@ MOPs Extract Attributes is the complement to Apply Attributes. Extract Attribute
 ![index from attribute](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/index_from_attribute.gif)
 
 MOPs Index From Attribute creates a point attribute `i@mops_index` that the MOPs Instancer will use by default to determine what instances to place on different points if the "Indexing Mode" of the MOPs Instancer is set to "Point Attribute." It creates this index from any existing attribute via remapping it to a given minimum and maximum range. The defaults remap the `f@mops_falloff` attribute to a range of index integers from 0 to 3. The above example shows seven different instances being copied to points on a line that have an animated falloff generating a `i@mops_index` attribute via this node.
+
+## MOPs Neighbors
+![neighbors](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/neighbors.gif)
+
+MOPs Neighbors stores information about neighboring points or packed primitives to an attribute, that can be generated (or later regenerated) as polyline primitives connecting these neighbors. You can use this node to establish connectivity between nearby primitives for things like custom spread solvers, or to create "Praxis" style effects between primitives. The example on the left shows a simple neighbor network between points, computed from a "reference" frame. The color of the lines represents the total edge distance to each point from the "Start Point Group" (the large cube in the upper left). The example on the right shows a simple "Praxis" effect, which simply draws new lines each frame as the instances move.
