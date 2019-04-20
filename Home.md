@@ -68,6 +68,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Aim](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-aim) - Aims packed primitives towards goal positions.
 
+[MOPs Align](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align) - Moves the pivots of packed primitives relative to their bounding boxes.
+
 [MOPs Color Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-color) - Applies a color ramp based on falloff.
 
 [MOPs Curl Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curl-modifier) - Applies curl noise to the position and/or orientation of objects.
