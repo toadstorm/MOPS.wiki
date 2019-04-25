@@ -105,7 +105,7 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Index From Attribute](https://github.com/toadstorm/MOPS/wiki/Tools#mops-index-from-attribute) - Converts any point attribute (such as `f@mops_falloff`) into `i@mops_index`, suitable for use as the Template Points for a MOPs Instancer.
 
-[MOPs Neighbors]() - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
+[MOPs Neighbors](https://github.com/toadstorm/MOPS/wiki/Tools#mops-neighbors) - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
 
 [MOPs Noise Patterns]() - Create vector or scalar noise from a variety of noise functions.
 
