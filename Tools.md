@@ -36,3 +36,8 @@ MOPs Index From Attribute creates a point attribute `i@mops_index` that the MOPs
 ![neighbors](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/neighbors.gif)
 
 MOPs Neighbors stores information about neighboring points or packed primitives to an attribute, that can be generated (or later regenerated) as polyline primitives connecting these neighbors. You can use this node to establish connectivity between nearby primitives for things like custom spread solvers, or to create "Plexus" style effects between primitives. The example on the left shows a simple neighbor network between points, computed from a "reference" frame. The color of the lines represents the total edge distance to each point from the "Start Point Group" (the large cube in the upper left). The example on the right shows a simple "Plexus" effect, which simply draws new lines each frame as the instances move.
+
+## MOPs Noise Patterns
+![noise patterns](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/noise_patterns.gif)
+
+MOPs Noise Patterns is the basis for many of the noises used throughout MOPs (the Noise Modifier and Noise Falloff nodes in particular). It can generate either scalar or vector noises in a variety of patterns. The above example shows an identical noise function, in vector mode on the left and in scalar mode on the right. Most of the noise patterns can be run in "time-varying" mode, which is an easy way to get constantly-evolving noise without having to animate the offset.
