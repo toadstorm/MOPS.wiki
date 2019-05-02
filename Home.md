@@ -107,13 +107,13 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Neighbors](https://github.com/toadstorm/MOPS/wiki/Tools#mops-neighbors) - Computes an array attribute consisting of neighboring point numbers, and optionally connects them with polylines.
 
-[MOPs Noise Patterns]() - Create vector or scalar noise from a variety of noise functions.
+[MOPs Noise Patterns](https://github.com/toadstorm/MOPS/wiki/Tools#mops-noise-patterns) - Create vector or scalar noise from a variety of noise functions.
 
-[MOPs Orient Curve]() - Creates an orientation frame for the points along a curve using MOPs Parallel Transport, with additional twisting controls.
+[MOPs Orient Curve](https://github.com/toadstorm/MOPS/wiki/Tools#mops-orient-curve) - Creates an orientation frame for the points along a curve using MOPs Parallel Transport, with additional twisting controls.
 
-[MOPs Parallel Transport]() - Uses the Parallel Transport algorithm to generate normal, tangent and binormal vectors from an input spline.
+[MOPs Parallel Transport](https://github.com/toadstorm/MOPS/wiki/Tools#mops-orient-curve) - Uses the Parallel Transport algorithm to generate normal, tangent and binormal vectors from an input spline.
 
-[MOPs Preview Falloff]() - Previews the `f@mops_falloff` attribute using colored sprites.
+[MOPs Preview Falloff](https://github.com/toadstorm/MOPS/wiki/Tools#preview-falloff) - Previews the `f@mops_falloff` attribute using colored sprites.
 
 [MOPs Reorient]() - Allows the local rotation axes of MOPs packed primitives to be changed without unpacking or changing the visible orientation.
 
