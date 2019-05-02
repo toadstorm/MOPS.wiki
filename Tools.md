@@ -41,3 +41,8 @@ MOPs Neighbors stores information about neighboring points or packed primitives 
 ![noise patterns](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/noise_patterns.gif)
 
 MOPs Noise Patterns is the basis for many of the noises used throughout MOPs (the Noise Modifier and Noise Falloff nodes in particular). It can generate either scalar or vector noises in a variety of patterns. The above example shows an identical noise function, in vector mode on the left and in scalar mode on the right. Most of the noise patterns can be run in "time-varying" mode, which is an easy way to get constantly-evolving noise without having to animate the offset.
+
+## MOPs Orient Curve
+![noise patterns](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/orient_curve.gif)
+
+MOPs Orient Curve uses Parallel Transport to compute an orientation frame for each point along a curve. It has built-in controls for twisting as well. It's intended as a more convenient implementation of MOPs Parallel Transport, which outputs vectors instead of an orient quaternion and has no other controls. MOPs Parallel Transport is an implementation of the Parallel Transport algorithm, as described by Entagma in [this tutorial video](https://vimeo.com/251091418). It's a stable way of determining a smooth orientation frame along the length of a curve, without the typical instabilities introduced by animation in the Polyframe SOP.
