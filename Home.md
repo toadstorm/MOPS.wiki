@@ -113,7 +113,7 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Parallel Transport](https://github.com/toadstorm/MOPS/wiki/Tools#mops-orient-curve) - Uses the Parallel Transport algorithm to generate normal, tangent and binormal vectors from an input spline.
 
-[MOPs Preview Falloff](https://github.com/toadstorm/MOPS/wiki/Tools#preview-falloff) - Previews the `f@mops_falloff` attribute using colored sprites.
+[MOPs Preview Falloff](https://github.com/toadstorm/MOPS/wiki/Tools#mops-preview-falloff) - Previews the `f@mops_falloff` attribute using colored sprites.
 
 [MOPs Reorient]() - Allows the local rotation axes of MOPs packed primitives to be changed without unpacking or changing the visible orientation.
 
