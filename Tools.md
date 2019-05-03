@@ -62,3 +62,10 @@ MOPs Reorient creates a quaternion point attribute, `p@mops_orient`, that acts a
 This SOP is very useful for providing a more accurate orientation for pieces that you've just run through MOPs Explode, and want to actually "explode" outwards when translating in Z. Normally when you run MOPs Convert or MOPs Explode, the local orientations of each packed primitive are left at the default, so when you translate them, they'll all move in the same direction. This is rarely what you want after an Explode operation, so you can use MOPs Reorient to transfer the orientation of the original unexploded mesh to your exploded primitives, without actually modifying the underlying packed primitives at all.
 
 The above example is taking a bunch of cubes fresh out of a MOPs Instancer and reorienting them using a polygon sphere. Translating the primitives along their local Z axis causes them to move in a roughly spherical pattern.
+
+## MOPs Set Sequence Time
+![set sequence time](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/set_sequence_time.gif)
+
+MOPs Set Sequence Time adjusts the frame/index of a packed disk sequence or Alembic sequence that's been instanced via the MOPs Instancer. You can either use a point attribute or an expression to set the timing. You can also adjust the cycling mode of the sequences; this SOP supports the standard cycle types offered by Packed Disk Sequences (cycle, clamp, mirror and strict) and extends them to work with Alembic sequences as well. It does this with the help of a few point attributes added to your packed primitives: `s@mops_abc_wrap`, `f@mops_abc_start`, and `f@mops_abc_end`.
+
+The MOPs Delay SOP can be used alongside packed sequences, too! Just enable the "Do Sequence Delay" parameter.
