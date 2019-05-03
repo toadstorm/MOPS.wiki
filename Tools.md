@@ -69,3 +69,8 @@ The above example is taking a bunch of cubes fresh out of a MOPs Instancer and r
 MOPs Set Sequence Time adjusts the frame/index of a packed disk sequence or Alembic sequence that's been instanced via the MOPs Instancer. You can either use a point attribute or an expression to set the timing. You can also adjust the cycling mode of the sequences; this SOP supports the standard cycle types offered by Packed Disk Sequences (cycle, clamp, mirror and strict) and extends them to work with Alembic sequences as well. It does this with the help of a few point attributes added to your packed primitives: `s@mops_abc_wrap`, `f@mops_abc_start`, and `f@mops_abc_end`.
 
 The MOPs Delay SOP can be used alongside packed sequences, too! Just enable the "Do Sequence Delay" parameter.
+
+## MOPs Visualize Frame
+![visualize frame](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/visualize_frame.gif)
+
+MOPs Visualize Frame is a handy tool to quickly visualize the local orientation axes of any packed primitive. It can also visualize the orientations of any other meshes or points that have a `p@orient` attribute, or `v@N` and `v@up` attributes.
