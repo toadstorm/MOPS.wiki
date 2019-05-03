@@ -115,8 +115,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Preview Falloff](https://github.com/toadstorm/MOPS/wiki/Tools#mops-preview-falloff) - Previews the `f@mops_falloff` attribute using colored sprites.
 
-[MOPs Reorient]() - Allows the local rotation axes of MOPs packed primitives to be changed without unpacking or changing the visible orientation.
+[MOPs Reorient](https://github.com/toadstorm/MOPS/wiki/Tools#mops-reorient) - Allows the local rotation axes of MOPs packed primitives to be changed without unpacking or changing the visible orientation.
 
-[MOPs Set Sequence Time]() - Changes the frame index of Packed Disk Sequences or Packed Alembics that were generated via the MOPs Instancer.
+[MOPs Set Sequence Time](https://github.com/toadstorm/MOPS/wiki/Tools#mops-set-sequence-time) - Changes the frame index of Packed Disk Sequences or Packed Alembics that were generated via the MOPs Instancer.
 
-[MOPs Visualize Frame]() - Visualizes the "up", "normal", and "side" axes of any points with an "orient" attribute.
+[MOPs Visualize Frame](https://github.com/toadstorm/MOPS/wiki/Tools#mops-visualize-frame) - Visualizes the "up", "normal", and "side" axes of any points with an "orient" attribute.
