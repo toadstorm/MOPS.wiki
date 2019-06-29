@@ -6,16 +6,30 @@ MOPs (Motion OPerators for Houdini) is a set of tools for SideFX Houdini that ar
 
 Houdini 16.5 or higher (any license type)
 
-## INSTALLATION ##
+# INSTALLATION
 
-1. Download the desired release from the [Releases](https://github.com/toadstorm/MOPS/releases) page and extract it to the desired location, or `git clone https://github.com/toadstorm/MOPS.git`.
-2. Add to your houdini.env file as follows:
-* `MOPS = /path/to/your/MOPS/folder`
-* `HOUDINI_PATH = $MOPS;&`
-If you already have a HOUDINI_PATH defined, you just need to append $MOPS to it, but make sure that `&` is the last item.
-On Windows, the separator to use between paths is `;`. On OSX and Linux, use `:`, for example:
-`HOUDINI_PATH = $MOPS:&`
-3. Start Houdini and hit the "+" button on the right of your shelf tabs. From the Shelves menu, you should see a shelf named "MOPs". Enable it. That's it! You're ready to go. If you don't see any MOPs nodes, try jumping into a Geometry network.
+## Step 1: Downloading MOPs
+
+**Option 1 (users who are familiar with Git)**: Navigate to the folder you want to contain MOPs, and from BASH / Git BASH type: git clone https://github.com/toadstorm/MOPS.git
+
+**Option 2 (what's Git?)**: Download the desired release directly from the releases page and extract it to your hard drive or network share.
+
+## Step 2: Configuring Your Environment
+
+**Option 1: Plugin (17.5+ only)** For those of you running Houdini 17.5 or later, you have an option for a much easier install. Simply create a folder inside your Houdini preferences directory (where the houdini.env typically is) called "packages", and place the MOPS.json file from the MOPs download into that folder. Then edit MOPS.json and change the "path" variable to match the install path.
+
+**Option 2: Edit Houdini.env** You need to add the MOPS root directory to your Houdini environment file. For more information about the Houdini environment file, see this help link. Edit your houdini.env file and create a variable called MOPS that points to the new folder you just extracted MOPs to. The folder you point to should be the one that contains "otls", "scripts", and "toolbar": MOPS="/path/to/MOPS"
+
+Finally, add $MOPS to your HOUDINI_PATH: HOUDINI_PATH=$HOUDINI_PATH;$MOPS;&
+
+If you already have a HOUDINI_PATH defined, you can simply append $MOPS to that existing HOUDINI_PATH. For example, if you're using both MOPs and QLib:
+
+MOPS="/path/to/MOPS"
+QLIB="/path/to/qlib"
+HOUDINI_PATH=$HOUDINI_PATH;$QLIB;$MOPS;&
+Note: On Linux and OSX, use : instead of ; to separate your paths.
+
+It's important that your HOUDINI_PATH always ends in ;&. You can append any other paths you like, but the last path should be &. This will ensure that Houdini's built-in operators work normally.
 
 **Note**: Don't install MOPs inside an existing Houdini scanned directory (such as /documents/houdinixx.x). This may cause problems with shelves and other tools.
 
