@@ -8,7 +8,7 @@ The MOPs Aim Modifier orients copies towards a particular point in space, toward
 ## MOPs Align
 ![mops align](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/align.gif)
 
-AKA MOPs Pivot. The MOPs Align Modifier moves the pivots of packed primitives relative to the individual bounding box of each primitive. This pivot adjustment can either be applied as a transformation of the primitive itself, or as an invisible adjustment of the pivot only. You can use this Modifier to ensure that the pivots of objects of different sizes and shapes are all scaling or rotating from the same relative positions.
+AKA MOPs Pivot. The MOPs Align Modifier moves the pivots of packed primitives relative to the individual bounding box of each primitive. This pivot adjustment can either be applied as a transformation of the primitive itself, or as an invisible adjustment of the pivot only. You can use this Modifier to ensure that the pivots of objects of different sizes and shapes are all scaling or rotating from the same relative positions. You can also explicitly set a pivot, either in local or world space. This allows for all kinds of interesting transformations with clever pivot use.
 
 ## MOPs Color
 ![mops color](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/color.gif)
