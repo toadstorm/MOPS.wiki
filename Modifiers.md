@@ -8,7 +8,7 @@ The MOPs Aim Modifier orients copies towards a particular point in space, toward
 ## MOPs Align
 ![mops align](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/align.gif)
 
-The MOPs Align Modifier moves the pivots of packed primitives relative to the individual bounding box of each primitive. This pivot adjustment can either be applied as a transformation of the primitive itself, or as an invisible adjustment of the pivot only. You can use this Modifier to ensure that the pivots of objects of different sizes and shapes are all scaling or rotating from the same relative positions.
+AKA MOPs Pivot. The MOPs Align Modifier moves the pivots of packed primitives relative to the individual bounding box of each primitive. This pivot adjustment can either be applied as a transformation of the primitive itself, or as an invisible adjustment of the pivot only. You can use this Modifier to ensure that the pivots of objects of different sizes and shapes are all scaling or rotating from the same relative positions.
 
 ## MOPs Color
 ![mops color](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/color.gif)
@@ -66,6 +66,9 @@ If you're using Advect mode and you want the attributes of your copies to update
 MOPs Orient Mesh computes orientation frames on input geometry. It's a little like the Polyframe SOP, but with some fancier options. This node is best used to prepare meshes before using them in the MOPs Move Along Mesh SOP. The visualized yellow vector is the "up" vector, which is used as the direction of motion for MOPs Move Along Mesh.
 
 For easy "swirling" movement over a mesh, try setting the Compute Method to "N and Up" and enable "Cross Up Vector". This will "wrap" the yellow up vector along the surface of the mesh. You can optionally add curl noise to get more swirly behavior, or enable blurring to soften rough patches.
+
+## MOPs Pivot
+See [MOPs Align](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align).
 
 ## MOPs Randomize
 ![randomize](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/randomize.gif)
