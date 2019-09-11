@@ -100,6 +100,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Orient Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-orient-mesh) - Generates useful orientation frames on a polygon mesh for use with MOPs Move Along Mesh.
 
+[MOPs Pivot](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align) - AKA MOPs Align.
+
 [MOPs Randomize](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-randomize) - Randomizes transforms and other properties of MOPs packed primitives.
 
 [MOPs Relax Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-relax) - Pushes objects apart to try to resolve overlaps.
