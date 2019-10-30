@@ -42,6 +42,8 @@ The following is a list of all MOPs nodes you can use. For detailed help per-par
 ### [Generators](https://github.com/toadstorm/MOPS/wiki/Generators) ###
 Generators create geometry, either polygons or packed primitives ("instances").
 
+[MOPs Convert](https://github.com/toadstorm/MOPS/wiki/Generators#mops-convert) - Converts geometry or standard packed primitives into MOPs-compatible packed primitives, with all the necessary point attributes.
+
 [MOPs Explode](https://github.com/toadstorm/MOPS/wiki/Generators#mops-explode) - Breaks the individual faces of a polygon into MOPs packed primitives.
 
 [MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-instancer) - Creates and arranges copies of things.
@@ -114,8 +116,6 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 These are miscellaneous tools, some of which are low-level nodes intended for use by TDs to create their own new MOPs operators. 
 
 [MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
-
-[MOPs Convert](https://github.com/toadstorm/MOPS/wiki/Tools#mops-convert) - Converts geometry or standard packed primitives into MOPs-compatible packed primitives, with all the necessary point attributes.
 
 [MOPs Extract Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-extract-attributes) - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
 
