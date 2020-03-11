@@ -24,6 +24,6 @@ MOPs also comes with some other great tools for messing around with meshes and c
 ![falloff_rbd_activate](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_1/mops_falloff_activate.gif)
 *Example file: [falloff_rbd_activate.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_1/hip/falloff_rbd_activate.hip)*
 
-It’s important to note that MOPs is built as an API… the main Tool nodes I’m going to describe in the next chapter, [Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) and [Extract Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-extract-attributes), are used internally by most other MOPs nodes, and they’re open for you to use for one-off effects or to create your own entirely new tools. 
+It’s important to note that **MOPs is built as an API…** the main Tool nodes I’m going to describe in the next chapter, [Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) and [Extract Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-extract-attributes), are used internally by most other MOPs nodes, and they’re open for you to use for one-off effects or to create your own entirely new tools. 
 
 The next tutorial is going to explain what the core MOPs nodes do in practical terms, and how they can be used to make all of these special attributes easier to work with.
