@@ -9,7 +9,7 @@ In any 3D package, you’ll find a concept like “instances”: meaning, a bunc
 In Houdini there are a few different kinds of instancing available, but the most common kind you’ll see currently are called “packed primitives”. When you use the Copy SOP with “Pack and Instance” enabled, or when you use the Pack SOP alone, what you’ll get is a kind of “reference” to a mesh, represented as a single point in the Geometry Spreadsheet. The P attribute represents the position of each instance in space, but the rest of the transform information is cruelly hidden away from you in what Houdini calls an “intrinsic attribute.” Intrinsic attributes tend to store little secrets about all kinds of objects in Houdini, like whether it’s a polygon or a NURBs surface, what attributes it has, or, more importantly, what its **transform** is: its position, orientation, and scale.
 
 ![spreadsheet](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/spreadsheet.png)
-* What's VEX for "crying while vomiting"? *
+*What's the VEX function for "crying while vomiting"?*
 
 It’s easy enough to move these points around by manipulating the P attribute if you’re even a little familiar with Houdini… there’s plenty of operators that can handle that easily. However, things get a lot trickier when you want to rotate or scale packed primitives, and even more tricky to do any of these transformations in their local spaces. 
 
