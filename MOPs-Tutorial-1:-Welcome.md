@@ -22,6 +22,7 @@ World Space | Local Space
 MOPs gives you the tools to easily modify these intrinsic attributes, in world or local space, without having to write any code or think too much about linear algebra. The less you have to step back and worry about the math, the more you can focus on art, discovery, and play. An important thing to remember is that **MOPs is just a toolkit for manipulating attributes that already exist in Houdini.** There’s nothing special about MOPs nodes other than the nice little icons… everything here is native Houdini. That means that you can mix and match MOPs nodes with regular Houdini nodes with very few exceptions. MOPs will work on any packed primitives, but they’ll work best when the points representing those primitives have an id attribute. Because packed primitives are represented as points, many MOPs nodes will also work just fine on regular old points, too!
 
 MOPs also comes with some other great tools for messing around with meshes and curves, retiming animations, and a whole host of special “Falloff” nodes that can quickly be used to modulate the effects of other MOPs nodes. Like everything else in MOPs, though, these Falloff nodes are just messing with point attributes, so you can use them for completely unrelated effects! 
+
 ![falloff_rbd_activate](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_1/mops_falloff_activate.gif)
 *Example file: [falloff_rbd_activate.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_1/hip/falloff_rbd_activate.hip)*
 
