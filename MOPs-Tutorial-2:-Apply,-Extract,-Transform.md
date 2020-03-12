@@ -32,7 +32,9 @@ If I change this to “Add” mode, though, things get more interesting. Apply A
 ![apply basic add](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/apply_basic_add.gif)
 *Apply Attributes in Add mode: The same rotation as before, but combined with the existing random rotation.*
 
->You can think of Apply Attributes as a *goal* for your transform attributes... it's very much like a blend shape (and in some cases can be used as one!), but it applies to packed primitives as well as points.
+### Remember this node!
+
+**Apply Attributes is a goal** for your transform attributes... it's very much like a blend shape (and in some cases can be used as one!), but it applies to packed primitives as well as points, and it can be applied additively.
 
 Apply Attributes is great at setting and combining transform attributes in all sorts of ways, but it's pretty annoying to define rotations using vectors like this. Handling these transformations more intuitively is the job of the third fundamental MOPs node: the [MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform-modifier).
 
