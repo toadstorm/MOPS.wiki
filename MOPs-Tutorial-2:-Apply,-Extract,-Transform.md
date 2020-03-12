@@ -25,7 +25,7 @@ Let’s say I have a handful of packed primitives here, and I want them to all r
 Now to set these rotations using template point attributes. First, I'll randomize the rotations of all my packed primitives, to better illustrate this example. If I make a set of points to match these packed primitives, and manually set their `up` attribute to face Y (0,1,0), and their `N` attribute (N is the “forward” axis for the Copy SOP) to face X (1,0,0), you can see that if I run Apply Attributes in “Set” mode for rotation, all of the copies will now face in the same direction, pointing the forward (Z) axis towards X. 
 
 ![apply basic set](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/apply_basic_set.gif)
-*Rotating some random gnomons to face +Z to +X, a 90-degree rotation around Y.*
+*Rotating some random gnomons to face +Z to +X.*
 
 If I change this to “Add” mode, though, things get more interesting. Apply Attributes is now considering these two vectors as describing a rotation rather than an absolute orientation. So now you can see that the 90-degree rotation we’ve defined is being added to the existing orientation, in its local space (meaning, around the local Y-axis).
 
