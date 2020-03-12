@@ -49,3 +49,4 @@ Sometimes it can be a little tricky to really see how all these transforms are b
 ![visualize frame](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/visualize_frame.gif)
 *Visualize Frame helps debug difficult-to-read transformations. Example file: [transform_basic.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/hip/transform_basic.hip)*
 
+Next up, we'll take a look at a few other nodes we can use to modify these transforms and how they're applied to our objects. 
