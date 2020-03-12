@@ -13,6 +13,8 @@ Remember that packed primitives are represented by points… I could pass these 
 ![extract basic](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/extract_basic.gif)
 *Using the extracted attributes to copy new geometry. Example file: [extract_basic.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/hip/extract_basic.hip)*
 
+Extract Attributes is generally meant to work with packed primitives, but it will also decompose the `p@orient` point attribute for you into `v@N` and `v@up` from regular points, if provided.
+
 ## Apply Attributes
 
 The counterpart to Extract Attributes is [MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes). Apply Attributes is used **everywhere** in MOPs, in almost every Modifier and in some Generators as well. It takes these familiar template point attributes and uses them to modify the transform intrinsic attributes of packed primitives. It can be used to either match the transform attributes of the incoming points, or to combine the transforms, such as adding a translation or a rotation to the existing transform. It can do this either in world space, or in the local space of the packed primitive, which means you can do cumulative transforms just like you would at the Object level in Houdini.
