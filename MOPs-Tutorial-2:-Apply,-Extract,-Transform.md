@@ -41,7 +41,7 @@ The MOPs Transform Modifier takes these somewhat unintuitive vectors used to ori
 ![transform world](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/transform_world.gif)
 *Translating each instance along world Z. Example file: [transform_basic.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/hip/transform_basic.hip)*
 
-![transform world](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/transform_world.gif)
+![transform world](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/transform_local.gif)
 *Translating each instance along local Z. Example file: [transform_basic.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/hip/transform_basic.hip)*
 
 Sometimes it can be a little tricky to really see how all these transforms are being applied, especially when debugging a complicated scene, so I’ve built the [MOPs Visualize Frame](https://github.com/toadstorm/MOPS/wiki/Tools#mops-visualize-frame) node to help you quickly see the local orientation “frame” of each packed primitive.  You can see the local frame of each object twisting around as we animate the rotation. If you get stuck trying to figure out why things aren’t rotating the way you’d expect, keep this node handy!
