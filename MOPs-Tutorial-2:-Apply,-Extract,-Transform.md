@@ -25,18 +25,18 @@ Let’s say I have a handful of packed primitives here, and I want them to all r
 Now to set these rotations using template point attributes. First, I'll randomize the rotations of all my packed primitives, to better illustrate this example. If I make a set of points to match these packed primitives, and manually set their `up` attribute to face Y (0,1,0), and their `N` attribute (N is the “forward” axis for the Copy SOP) to face X (1,0,0), you can see that if I run Apply Attributes in “Set” mode for rotation, all of the copies will now face in the same direction, pointing the forward (Z) axis towards X. 
 
 ![apply basic set](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/apply_basic_set.gif)
-*Rotating some random gnomons to face +Z to +X.*
+*Apply Attributes in "Set" mode: Rotating some random gnomons to face +Z to +X.*
 
 If I change this to “Add” mode, though, things get more interesting. Apply Attributes is now considering these two vectors as describing a rotation rather than an absolute orientation. So now you can see that the 90-degree rotation we’ve defined is being added to the existing orientation, in its local space (meaning, around the local Y-axis).
 
 ![apply basic add](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/apply_basic_add.gif)
-*The same rotation as before, but combined with the existing random rotation.*
+*Apply Attributes in Add mode: The same rotation as before, but combined with the existing random rotation.*
 
-This adding of rotations is more or less the job of the third fundamental MOPs node: the [MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform-modifier).
+Apply Attributes is great at setting and combining transform attributes in all sorts of ways, but it's pretty annoying to define rotations using vectors like this. Handling these transformations more intuitively is the job of the third fundamental MOPs node: the [MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform-modifier).
 
 ## Transform Modifier
 
-The MOPs Transform Modifier takes these somewhat unintuitive vectors used to orient things, and presents them in the way everyone who’s used any 3D software is familiar with: translate, rotate, scale. Internally, it’s starting with a default transform matrix, typically called the “identity” matrix, then transforming that matrix according to these familiar controls, and then using Apply Attributes afterwards to accumulate those changes. The Transform Modifier also does a little bit of extra magic to convert any translations into the local space of the packed primitives, by literally rotating the translate vector into the local space of each primitive before adding the result to the P attribute. Of course, just like with Apply Attributes, we can apply these transformations in world space as well.
+The MOPs Transform Modifier takes these somewhat unintuitive vectors used to position, orient, and scale things, and presents them in the way everyone who’s used any 3D software is familiar with: translate, rotate, scale. Internally, it’s starting with a default transform matrix, typically called the “identity” matrix, then transforming that matrix according to these familiar controls, and then using Apply Attributes afterwards to accumulate those changes. The Transform Modifier also does a little bit of extra magic to convert any translations into the local space of the packed primitives, by literally rotating the translate vector into the local space of each primitive before adding the result to the P attribute. Of course, just like with Apply Attributes, we can apply these transformations in world space as well.
 
 ![transform world](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/transform_world.gif)
 *Translating each instance along world Z. Example file: [transform_basic.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_2/hip/transform_basic.hip)*
