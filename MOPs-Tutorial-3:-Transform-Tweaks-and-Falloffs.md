@@ -18,7 +18,7 @@ Falloffs allow you to create complex animations with simple gestures. Some of th
 
 *"I don't feel so good..." Example file [falloff_spread.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_3/hip/falloff_spread.hip)*
 
-There's two **very important** things to note about about MOPs Falloff nodes. One: you can easily make your own Falloffs in VEX or VOPs just by binding any floating point value you like to `@mops_falloff`. Two: you can use MOPs Falloff nodes to output any point attribute you like. The "Falloff Attribute" parameter defaults to "mops_falloff", but you can modify this to leverage all the convenient falloff functions in MOPs to mess with any other function in Houdini that leverages attributes (i.e., most of them). For example, the PolyExtrude SOP is perfectly happy to accept attributes to modify the output.
+There's two **very important** things to note about about MOPs Falloff nodes. One: you can easily make your own Falloffs in VEX or VOPs just by binding any floating point value you like to `@mops_falloff`. Two: you can use MOPs Falloff nodes to output any point attribute you like. The "Falloff Attribute" parameter defaults to "mops_falloff", but you can modify this to leverage all the convenient falloff functions in MOPs to mess with any other function in Houdini that uses attributes (i.e., most of them). For example, the PolyExtrude SOP is perfectly happy to accept attributes to modify the output.
 
 ![falloff extrude](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_3/falloff_extrude.gif)
 
