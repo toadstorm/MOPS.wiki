@@ -30,6 +30,17 @@ The MOPs Subdivider subdivides, extrudes and rotates polygon faces based on the 
 ## MOPs Sweep Spline ##
 ![mops sweep](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_sweep_spline.gif)
 
+**Note:** Houdini 18 introduced a new Sweep SOP that can do just about everything MOPs Sweep Spline can do, and faster. MOPs Sweep Spline is still being left available in case you prefer the MOPs UI, but it's recommended that you give the new Sweep SOP a try.
+
 MOPs Sweep Spline is an easy way to generate polygon tubes from a backbone polyline and a polygonal cross-section. It has controls to twist and taper the generated tube, and creates normalized UVs for you automatically.
 
 If you notice your swept geometry connecting in strange ways, particularly from the end of the backbone back to the start, try enabling "Carve End" under the "Backbone" tab. 
+
+## MOPs Trails ##
+![mops trails](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_trails.gif)
+
+MOPs Trails creates *stable* polygon trails from input points or packed primitives. *Stable* means that the trails won't wobble or be susceptible to other resampling artifacts. It does this by computing the entire trail in advance and then slicing away the parts that haven't been generated yet, which means that sequences that are very long AND have a large number of primitives might take a long time to calculate. The generated trails also can be given stable UVs that won't slide as the trail evolves, along with a `@mops_falloff` attribute that *will* update as the trail evolves, so you can taper or otherwise modify the trail's properties afterwards. Trails are generated per-point based on the "trail attribute", which defaults to `i@id`.
+
+The Fuse Distance parameter is to ensure that you don't get tons of extra trail points if an input point is stopped or moving extremely slowly. If your scene is very tiny or very enormous, you might need to adjust this to compensate.
+
+MOPs Trails also can automatically clip the trails based on either the arc length of each trail, or the age of each trail's points. You can individually adjust the trail lengths for each trail either through the Randomization options, or by using a VEXpression.
