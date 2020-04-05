@@ -4,7 +4,7 @@ MOPs has a small category of nodes called [Generators](https://github.com/toadst
 
 ## The MOPs Instancer
 
-The most commonly used Generator is the MOPs Instancer, which is a kind of souped-up version of Houdini’s Copy SOP. The MOPs Instancer can automatically handle randomized or ordered instance variations, including **weighted probabilities** for variations, and **automatically interpolates** positions and orientations of copies over deforming template geometry. It also comes with a bunch of convenient distribution patterns for creating grids, rings, spheres, honeycomb patterns, and so on.
+The most commonly used Generator is the [MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-instancer), which is a kind of souped-up version of Houdini’s Copy SOP. The MOPs Instancer can automatically handle randomized or ordered instance variations, including **weighted probabilities** for variations, and **automatically interpolates** positions and orientations of copies over deforming template geometry. It also comes with a bunch of convenient distribution patterns for creating grids, rings, spheres, honeycomb patterns, and so on.
 
 ![mops instancer](https://github.com/toadstorm/MOPS_wiki_gifs/raw/master/mops_instancer.gif)
 
