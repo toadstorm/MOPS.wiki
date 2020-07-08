@@ -56,4 +56,4 @@ Default Orient | MOPs Reorient
 
 *Translating in Z with the default orientation, and with an orientation transferred from the pre-shattered geometry. Example file: [reorient.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_3/hip/reorient.hip)*
 
-
+In the [next tutorial section](https://github.com/toadstorm/MOPS/wiki/MOPs-Tutorial-4:-Creating-Instances), we'll go over the many ways in which you can create instances (packed primitives) in MOPs. 
