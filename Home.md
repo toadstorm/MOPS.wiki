@@ -37,8 +37,8 @@ It's important that your HOUDINI_PATH always ends in ;&. You can append any othe
 See [Basics](Basics) for an overview of what MOPs does and how it works.
 
 ## TUTORIALS ##
-See [MOPs Tutorial](MOPs-Tutorial) for an in-depth tutorial series on the MOPs system. 
-The [Houdini Hive Worldwide](https://www.youtube.com/watch?v=irAK6bw_Vnc) presentation has a good overview of what MOPs does, and a number of detailed use cases showcasing various parts of the MOPs system.
+* See [MOPs Tutorial](MOPs-Tutorial) for an in-depth tutorial series on the MOPs system. 
+* The [Houdini Hive Worldwide](https://www.youtube.com/watch?v=irAK6bw_Vnc) presentation has a good overview of what MOPs does, and a number of detailed use cases showcasing various parts of the MOPs system.
 
 ## NODE LIST ##
 The following is a list of all MOPs nodes you can use. For detailed help per-parameter, consult the internal Help page for each node. These links are just for a general usage overview.
