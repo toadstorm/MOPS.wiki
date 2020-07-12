@@ -98,8 +98,6 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Delay](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-delay) - Applies a delay (time-shift) effect to various transform or timing properties of objects.
 
-[MOPs Flocking]() - Uses the "boids" flocking algorithm to simulate simple crowd behavior.
-
 [MOPs Move Along Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-mesh) - Pushes objects along a polygon surface.
 
 [MOPs Move Along Spline](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-spline) - Pushes objects along one or more splines (curves).
