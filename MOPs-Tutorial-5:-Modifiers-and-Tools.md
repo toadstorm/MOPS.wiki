@@ -4,3 +4,27 @@
 
 Almost every MOPs Modifier at its core is creating or changing template point attributes on the input points, then using [MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) to apply those changes to the input geometry. If you want to make your own Modifiers, consider using Apply Attributes to ensure that your transformations operate as expected.
 
+This tutorial won't go over every single Modifier; just the ones that take a little bit more work to set up or are otherwise worth explaining in-depth. For an overview of what each individual Modifier does, check the [Modifiers](https://github.com/toadstorm/MOPS/wiki/Modifiers) page.
+
+## MOPs Noise Modifier
+
+The [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier) uses one of many different noise generators in [MOPs Noise Patterns](https://github.com/toadstorm/MOPS/wiki/Tools#mops-noise-patterns) to push packed primitives around. This modifier has two modes: A “simple” mode, which is entirely procedural, and an “Advect” mode which acts like a solver. You can generally get more complex motion out of a solver, but with the added expense of having to actually cache the simulation to see it play. 
+
+The Noise Modifier can either generate vector noise or scalar noise. Vector noise means that the points may be pushed in any direction. Scalar noise will displace the points along their normal or up axes. All of the noise functions by default will base the noise function on the current point position, but there’s a checkbox to use the “rest” attribute that MOPs automatically generates so that the noise pattern doesn’t change as the objects animate. Almost every noise pattern also supports “time-dependent” noise, which means the noise will evolve over time without needing to keyframe it. 
+
+If you switch to “Advect” mode, the controls get a little different. Rather than having an option to randomly rotate instances according to the sampled noise function, an “Aim Weight” parameter is used to control how much time it takes to aim each instance towards its direction of motion. The default value of 0.1 means that 10% of the target orientation is blended in at each timestep. You also gain the ability to emit trails from the animated instances, though this functionality has largely been replaced by the MOPs Trails generator, which has more options. Still, it can be a little more efficient to handle this from inside the noise solver, so it’s been left in.
+
+The last thing to note about Advect mode is that it’s a solver, so any animated changes to attributes upstream won’t affect the solver unless you go to the Solver Settings and add the attributes you want to update to the list. The @mops_falloff attribute is there by default so you don’t have to do anything if you’re just animating Falloff nodes upstream.
+
+Simple | Advect
+-------| -------
+![simple](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/noise_simple.gif) | ![advect](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/noise_advect.gif)
+
+*Simple mode vs. Advect mode. Simple mode is entirely procedural. Advect is a solver, building upon the previous frame. Advect can be slower, but allows you to aim the instances in the direction of motion. Example file: [noise_modifier.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/noise_modifier.hip)*
+
+The Noise Modifier isn't just for pushing stuff around, though. You can also use it to affect rotations (or even scales). Affecting rotations only in Simple mode can be a great way to quickly add movement to an otherwise static scene; for example, rustling leaves on trees.
+
+![trees](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/noise_leaves.gif)
+
+*Using the Noise Modifier in Simple mode to affect rotations only. The noise is being remapped to affect the local X-axis more than the other axes, so they pitch more than they roll or yaw. Example file: [noise_modifier.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/noise_modifier.hip)*
+
