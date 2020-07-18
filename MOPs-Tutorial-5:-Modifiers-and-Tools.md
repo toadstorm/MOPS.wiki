@@ -28,3 +28,24 @@ The Noise Modifier isn't just for pushing stuff around, though. You can also use
 
 *Using the Noise Modifier in Simple mode to affect rotations only. The noise is being remapped to affect the local X-axis more than the other axes, so they pitch more than they roll or yaw. Example file: [noise_modifier.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/noise_modifier.hip)*
 
+## MOPs Move Along Spline
+
+The [MOPs Move Along Spline](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-spline) modifier solves a very common problem in Houdini… how to move objects along a path. Houdini gives you some basic tools to handle this at the object level, but you’re on your own if you want to do it in SOPs, and it gets pretty complicated if you also want to handle the orientation of your objects as they move. MOPs Move Along Spline handles all of this automatically. It’s a very powerful node, but it can be used in a number of different ways so there’s quite a few settings to go through.
+
+Move Along Spline has a “simple” mode and an “advect” mode, just like the MOPs Noise Modifier. The only difference between the two modes is the same: simple mode is procedural, and advect mode is a solver. The controls don’t change much between modes, mostly just switching “goal” for “speed”, but the different modes can yield very different results.
+
+Something you’ll probably notice right away is the different variants of Move Along Spline in the Tab Menu… these are presets. The “Distribute” preset automatically places all your instances evenly along the target curve. You can use this either as the starting position for another Modifier, or as a cheap and easy way of sticking the packed primitives to the curve. The “Snap Group” preset snaps the centroid of all your objects to the start of the curve… this is handy if you want all the objects to appear like they’re moving as a group.
+
+![move along spline presets](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/move_along_spline_presets.gif)
+
+*The "Distribute" and "Snap Group" presets available from the Tab menu for MOPs Move Along Spline.
+
+Move Along Spline and its sister node, Move Along Mesh, both operate in two distinct steps: the “Attach” step and the “Animate” step. In the “Attach” step, you determine the initial state of your objects relative to the curve or curves. You can decide whether to attach to a specific curve primitive or just the nearest primitive, and then decide whether to use an attribute to decide where on the curve to attach to, or just attach to the nearest point on the selected curve. Once you’ve picked the point to attach to, you can use the Offset sliders to blend between the attached transform and the original transform. The Visualize Offset toggle draws a line to help you see where the attachment point is for each packed primitive… this can be helpful when your curve is twisting all over the place and it gets hard to debug motion.
+
+There’s also options in the Attach step for resampling and reorienting the curve. The orientation of the curve affects the direction your instances will aim in if Orient Offset isn’t set to 1.0, and it also affects how offset is applied… if your curve’s orientation is twisty, the offset vectors will twist as well as the instances move.
+
+![move along spline offset](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/move_along_spline_offset.gif)
+
+*Visualizing the "Maintain Offset" parameter. The offset vector is calculated based on the difference between the point position and the determined "attach" position. It rotates as the curve twists and turns. Example file: [move_along_spline_offset.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/move_along_spline_offset.hip)*
+
+One big thing to note about Modifiers, if you haven’t noticed already, is that most of them support VEXpressions. These are nifty ways to literally inject VEX code into an existing Wrangle, so you can customize what these nodes do even further. Any MOPs node that supports VEXpressions will have all of the parameters that you can write to written in comments as the default value. For example, I could completely randomize the speed of all of these objects by writing a rand() expression here and setting “speed” equal to the result. You can reference any point attribute you like in here, so if you’re having trouble getting exactly what you want, remember that you can just store a point attribute somewhere upstream and refer to it in a VEXpression later to set parameter values for individual points.
