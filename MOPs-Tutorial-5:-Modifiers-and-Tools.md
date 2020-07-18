@@ -38,7 +38,7 @@ Something you’ll probably notice right away is the different variants of Move 
 
 ![move along spline presets](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/move_along_spline_presets.gif)
 
-*The "Distribute" and "Snap Group" presets available from the Tab menu for MOPs Move Along Spline.
+*The "Distribute" and "Snap Group" presets available from the Tab menu for MOPs Move Along Spline.*
 
 Move Along Spline and its sister node, Move Along Mesh, both operate in two distinct steps: the “Attach” step and the “Animate” step. In the “Attach” step, you determine the initial state of your objects relative to the curve or curves. You can decide whether to attach to a specific curve primitive or just the nearest primitive, and then decide whether to use an attribute to decide where on the curve to attach to, or just attach to the nearest point on the selected curve. Once you’ve picked the point to attach to, you can use the Offset sliders to blend between the attached transform and the original transform. The Visualize Offset toggle draws a line to help you see where the attachment point is for each packed primitive… this can be helpful when your curve is twisting all over the place and it gets hard to debug motion.
 
