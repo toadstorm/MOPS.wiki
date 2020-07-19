@@ -48,4 +48,28 @@ There’s also options in the Attach step for resampling and reorienting the cur
 
 *Visualizing the "Maintain Offset" parameter. The offset vector is calculated based on the difference between the point position and the determined "attach" position. It rotates as the curve twists and turns. Example file: [move_along_spline_offset.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/move_along_spline_offset.hip)*
 
-One big thing to note about Modifiers, if you haven’t noticed already, is that most of them support VEXpressions. These are nifty ways to literally inject VEX code into an existing Wrangle, so you can customize what these nodes do even further. Any MOPs node that supports VEXpressions will have all of the parameters that you can write to written in comments as the default value. For example, I could completely randomize the speed of all of these objects by writing a rand() expression here and setting “speed” equal to the result. You can reference any point attribute you like in here, so if you’re having trouble getting exactly what you want, remember that you can just store a point attribute somewhere upstream and refer to it in a VEXpression later to set parameter values for individual points.
+One big thing to note about Modifiers, if you haven’t noticed already, is that most of them support VEXpressions. These are nifty ways to literally inject VEX code into an existing Wrangle, so you can customize what these nodes do even further. Any MOPs node that supports VEXpressions will have all of the parameters that you can write to written in comments as the default value. For example, you could completely randomize the speed of all of these objects by writing a rand() expression here and setting “speed” equal to the result. You can reference any point attribute you like in here, so if you’re having trouble getting exactly what you want, remember that you can just store a point attribute somewhere upstream and refer to it in a VEXpression later to set parameter values for individual points.
+
+![move along spline vexpression](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/move_along_spline_vexpression.gif)
+
+*Using a VEXpression to modulate the speed of instances, as well as the offset amount. Most MOPs Modifiers have full support for VEXpressions. Example file: [move_along_spline_vexpression.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/move_along_spline_vexpression.gif)*
+
+## Delay and Spring
+[MOPs Delay](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-delay) and [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier) are two specialized modifiers for adjusting existing motion. Delay will read incoming transformations and delay them by a number of seconds, multiplied by the falloff attribute. You can use this to add weight and complexity to otherwise very simple animations. MOPs Delay also works on packed sequences by default, though for best results you may want to set up cycling behavior first using MOPs Set Sequence Time.
+
+![mops delay](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/delay.gif)
+
+*MOPs Delay offsets the timing of input animation based on a falloff attribute. This allows for complex behavior with just a few keyframes. Example file: [delay.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/delay.hip)*
+
+The MOPs Spring Modifier applies spring forces to incoming motion, so that they appear to be bound to invisible rubber bands. The spring forces can be applied to any transformation component (Translate, Rotate, Scale), but also can be applied to Falloff and the sequence time, just like MOPs Delay. It’s another great way of dressing up otherwise simple animations to get more organic-looking behavior with little effort. Keep in mind that both the Spring Modifier and Delay are solvers, so you can’t count on attributes from outside the solver updating during the solve.
+
+![spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/spring.gif)
+
+*MOPs Spring applies spring forces to incoming transform attributes. Here, a simple scale operation is first run through a Delay to offset timing from the center, then MOPs Spring generates the bounce. Example file: [spring.hip](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/masterclass/part_5/hip/spring.hip)*
+
+### Remember that MOPs isn't just for packed primitives!
+
+Most of these Modifiers were built with the intention of modifying packed primitive transforms, but that doesn't mean they're the only thing you can use them on! MOPs Delay, for example, can be used on deforming polygon meshes. The only real difference between a packed primitive generated in MOPs and any old point is that points don't always have an orientation and an id attribute. Add those, though, and you could use MOPs Transform to push particles around in their local space, or use MOPs Spring Modifier on a walk cycle. Very few MOPs nodes actually require packed primitives!
+
+
+
