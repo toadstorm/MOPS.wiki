@@ -73,5 +73,5 @@ The MOPs Spring Modifier applies spring forces to incoming motion, so that they 
 
 Most of these Modifiers were built with the intention of modifying packed primitive transforms, but that doesn't mean they're the only thing you can use them on! MOPs Delay, for example, can be used on deforming polygon meshes. The only real difference between a packed primitive generated in MOPs and any old point is that points don't always have an orientation and an id attribute. Add those, though, and you could use MOPs Transform to push particles around in their local space, or use MOPs Spring Modifier on a walk cycle. Very few MOPs nodes actually require packed primitives!
 
-
+In the next section, we'll go over some of the Tool nodes we haven't already discussed.
 
