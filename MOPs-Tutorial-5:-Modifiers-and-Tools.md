@@ -8,6 +8,8 @@ This tutorial won't go over every single Modifier; just the ones that take a lit
 
 ## MOPs Noise Modifier
 
+![mops noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/noise.gif)
+
 The [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier) uses one of many different noise generators in [MOPs Noise Patterns](https://github.com/toadstorm/MOPS/wiki/Tools#mops-noise-patterns) to push packed primitives around. This modifier has two modes: A “simple” mode, which is entirely procedural, and an “Advect” mode which acts like a solver. You can generally get more complex motion out of a solver, but with the added expense of having to actually cache the simulation to see it play. 
 
 The Noise Modifier can either generate vector noise or scalar noise. Vector noise means that the points may be pushed in any direction. Scalar noise will displace the points along their normal or up axes. All of the noise functions by default will base the noise function on the current point position, but there’s a checkbox to use the “rest” attribute that MOPs automatically generates so that the noise pattern doesn’t change as the objects animate. Almost every noise pattern also supports “time-dependent” noise, which means the noise will evolve over time without needing to keyframe it. 
