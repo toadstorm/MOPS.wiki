@@ -69,4 +69,4 @@ In Houdini 18, the new Sweep SOP contains most of this functionality, **and is m
 
 *Using MOPs Trails to generate lines from animated geometry. The trails are then converted to tapered polygon tubes using MOPs Sweep Spline. Example file: [trails_sweep.hip](https://github.com/toadstorm/MOPS_wiki_gifs/raw/master/masterclass/part_4/hip/trails_sweep.hip)*
 
-In the next part of the MOPs Tutorial, we'll start exploring some of the many [Modifiers](https://github.com/toadstorm/MOPS/wiki/Modifiers) and [Tools](https://github.com/toadstorm/MOPS/wiki/Tools) we haven't already mentioned.
+In the [next part](https://github.com/toadstorm/MOPS/wiki/MOPs-Tutorial-5:-Modifiers) of the MOPs Tutorial, we'll start exploring some of the many [Modifiers](https://github.com/toadstorm/MOPS/wiki/Modifiers) we haven't already mentioned.
