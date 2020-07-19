@@ -16,7 +16,7 @@ The Noise Modifier can either generate vector noise or scalar noise. Vector nois
 
 If you switch to “Advect” mode, the controls get a little different. Rather than having an option to randomly rotate instances according to the sampled noise function, an “Aim Weight” parameter is used to control how much time it takes to aim each instance towards its direction of motion. The default value of 0.1 means that 10% of the target orientation is blended in at each timestep. You also gain the ability to emit trails from the animated instances, though this functionality has largely been replaced by the MOPs Trails generator, which has more options. Still, it can be a little more efficient to handle this from inside the noise solver, so it’s been left in.
 
-The last thing to note about Advect mode is that it’s a solver, so any animated changes to attributes upstream won’t affect the solver unless you go to the Solver Settings and add the attributes you want to update to the list. The @mops_falloff attribute is there by default so you don’t have to do anything if you’re just animating Falloff nodes upstream.
+The last thing to note about Advect mode is that it’s a solver, so any animated changes to attributes upstream won’t affect the solver unless you go to the Solver Settings and add the attributes you want to update to the list. The `mops_falloff` attribute is there by default so you don’t have to do anything if you’re just animating Falloff nodes upstream.
 
 Simple | Advect
 -------| -------
@@ -71,7 +71,7 @@ The MOPs Spring Modifier applies spring forces to incoming motion, so that they 
 
 ### Remember that MOPs isn't just for packed primitives!
 
-Most of these Modifiers were built with the intention of modifying packed primitive transforms, but that doesn't mean they're the only thing you can use them on! MOPs Delay, for example, can be used on deforming polygon meshes. The only real difference between a packed primitive generated in MOPs and any old point is that points don't always have an orientation and an id attribute. Add those, though, and you could use MOPs Transform to push particles around in their local space, or use MOPs Spring Modifier on a walk cycle. Very few MOPs nodes actually require packed primitives!
+Most of these Modifiers were built with the intention of modifying packed primitive transforms, but that doesn't mean they're the only thing you can use them on! MOPs Delay, for example, can be used on deforming polygon meshes. The only real difference between a packed primitive generated in MOPs and any old point is that points don't always have an orientation and an `id` attribute. Add those, though, and you could use MOPs Transform to push particles around in their local space, or use MOPs Spring Modifier on a walk cycle. Very few MOPs nodes actually require packed primitives!
 
 In the next section, we'll go over some of the [Tool](https://github.com/toadstorm/MOPS/wiki/Tools) nodes we haven't already discussed.
 
