@@ -76,3 +76,8 @@ This node projects a texture onto the incoming points, and remaps the luminance 
 ![falloff transform](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_transform.gif)
 
 This node can be used with some of the other Falloff nodes in order to transform the results in space. This is handy if you want several Falloff nodes to animate in unison, without having to manually match their transform channels to each other. Falloff nodes that accept MOPs Transform Falloff will have an input marked as "Falloff Transforms". Current nodes that accept a Transform Falloff include the Object Falloff, Shape Falloff, and Noise Falloff nodes. The above example is using two Shape Falloff nodes, one in Linear mode and the other in Spherical mode, animated by the same Transform Falloff.
+
+## MOPs Trigger Falloff *(Plus)*
+![falloff trigger](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_trigger.gif)
+
+MOPs Trigger Falloff is a solver that records the time at which an attribute crosses a given threshold value, and then can output a new Falloff value that fades in or out over time after the trigger is activated. It can also optionally output attributes defining when the trigger was activated for each point, or how much time has elapsed since the trigger was activated. You can use this to create all kinds of fading or incrementing effects; for example, you could activate instances of an animated sequence by using the "time elapsed" attribute of MOPs Trigger Falloff to drive a [MOPs Set Sequence Time](https://github.com/toadstorm/MOPS/wiki/Tools#mops-set-sequence-time).
