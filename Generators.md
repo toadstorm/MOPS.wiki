@@ -10,7 +10,7 @@ MOPs Convert has no way of knowing how you want the local axes of your new piece
 
 MOPs Explode converts primitives (faces) of a polygonal object into its own packed fragment. Each fragment is oriented according to the input geometry's normal and up vectors (these vectors can be manually overridden). If the orientation isn't ideal, you can always use MOPs Reorient to change their local orientations without actually rotating them. If you don't want every single primitive to be its own packed fragment, you can either use an integer primitive attribute or K-means clustering to break the object into larger chunks.
 
-## MOPs Greeble *(Plus)*
+## MOPs Greeble **(Plus)**
 ![MOPs Greeble](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_greeble.gif)
 
 MOPs Greeble is a little bit like the MOPs Subdivider in that it recursively subdivides geometry in a way that can be animated over time, but it creates its own very rectilinear subdivision pattern. It's great for adding machine-like or sci-fi detail to surfaces. Most of the various operations that Greeble can do (slicing, extrusion, separation) can be controlled by a Falloff attribute, and fine-tuned per iteration using the included ramp parameters.
