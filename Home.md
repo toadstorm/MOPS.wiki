@@ -104,6 +104,9 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Curl Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curl-modifier) - Applies curl noise to the position and/or orientation of objects.
 
+[MOPs Curve Toys **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curve-toys) - Applies various deformations to polyline curves.
+
+
 [MOPs Delay](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-delay) - Applies a delay (time-shift) effect to various transform or timing properties of objects.
 
 [MOPs Move Along Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-mesh) - Pushes objects along a polygon surface.
