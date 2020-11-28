@@ -33,7 +33,7 @@ MOPs Curve Toys is a catch-all operator designed to deform polyline curves in in
 
 These curve operations are very sensitive to the input orientation of the curve. If your curve doesn't already have an orientation, use [MOPs Orient Curve](https://github.com/toadstorm/MOPS/wiki/Tools#mops-orient-curve) or the Orientation Along Curve SOP to create one. If the resulting operation looks a little strange, for example your rolled-up curve isn't rolled up along a plane, try changing the "direction" of your curve orientation tool from "Next Edge" to "Previous Edge".
 
-## MOPs Deintersect
+## MOPs Deintersect *(Plus)*
 ![deintersect](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/deintersect.gif)
 
 MOPs Deintersect uses the Bullet solver to force objects apart so they don't overlap. You can optionally constrain the packed primitives so that they will only translate or only rotate in order to resolve overlaps, or even constrain them to a surface as in the example above. Because MOPs Deintersect is using Bullet, it's important to make sure that your objects are comprised of convex hulls for predictable and fast results. [MOPs Collision Geo]() or the Convex Decomposition SOP are both good choices to ensure that your objects will work with Bullet.
