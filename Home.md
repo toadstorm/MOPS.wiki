@@ -50,7 +50,7 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Explode](https://github.com/toadstorm/MOPS/wiki/Generators#mops-explode) - Breaks the individual faces of a polygon into MOPs packed primitives.
 
-[MOPs Greeble (Plus)](https://github.com/toadstorm/MOPS/wiki/Generators#mops-greeble-plus) - Recursively subdivides and extrudes polygons to make rectilinear details.
+[MOPs Greeble **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Generators#mops-greeble-plus) - Recursively subdivides and extrudes polygons to make rectilinear details.
 
 [MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-instancer) - Creates and arranges copies of things.
 
@@ -86,6 +86,8 @@ Falloffs create or modify the `f@mops_falloff` point attribute, which modulate t
 [MOPs Texture Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-texture-falloff) - Remaps a projected texture map into falloff.
 
 [MOPs Transform Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-transform-falloff) - A transform handle that can be used to modify the transform of most other Falloff nodes.
+
+[MOPs Trigger Falloff **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-trigger-falloff-plus) - Records when an existing attribute crosses a value threshold, then generates a falloff that can fade in or out after the trigger event.
 
 ### [Modifiers](https://github.com/toadstorm/MOPS/wiki/Modifiers) ###
 Modifiers change transformations or other properties of MOPs packed primitives.
