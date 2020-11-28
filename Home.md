@@ -50,6 +50,8 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Explode](https://github.com/toadstorm/MOPS/wiki/Generators#mops-explode) - Breaks the individual faces of a polygon into MOPs packed primitives.
 
+[MOPs Greeble (Plus)](https://github.com/toadstorm/MOPS/wiki/Generators#mops-greeble-plus) - Recursively subdivides and extrudes polygons to make rectilinear details.
+
 [MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-instancer) - Creates and arranges copies of things.
 
 [MOPs Subdivider](https://github.com/toadstorm/MOPS/wiki/Generators#mops-subdivider) - Divides and rotates polygon faces.
