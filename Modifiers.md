@@ -26,6 +26,13 @@ The Aim Weight determines how quickly your objects rotate to match their directi
 
 If you're using Advect mode and you want the attributes of your copies to update over time, add those attributes to the "Update Attributes" parameter under Solver Settings. By default this will update `@mops_falloff` so that you can animate it before applying the curl noise.
 
+## MOPs Curve Toys *(Plus)*
+![curve toys](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/curve_toys.gif)
+
+MOPs Curve Toys is a catch-all operator designed to deform polyline curves in interesting ways. There are currently three operations: Rollup, Unroll, and Helix. Rollup (left) takes an input curve and rolls it up like a carpet. The amount of rolling, or the tightness of the spiral, can be controlled by Falloff attributes. Unroll (center) takes non-straight curves and forces them to straighten out, modulated by falloff. Helix (right) winds input curves into a corkscrew or wave pattern (depending on each axis of the Amplitude parameter). 
+
+These curve operations are very sensitive to the input orientation of the curve. If your curve doesn't already have an orientation, use [MOPs Orient Curve](https://github.com/toadstorm/MOPS/wiki/Tools#mops-orient-curve) or the Orientation Along Curve SOP to create one. If the resulting operation looks a little strange, for example your rolled-up curve isn't rolled up along a plane, try changing the "direction" of your curve orientation tool from "Next Edge" to "Previous Edge".
+
 ## MOPs Delay
 ![delay](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/delay.gif)
 
