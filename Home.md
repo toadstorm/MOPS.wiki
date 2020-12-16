@@ -5,6 +5,7 @@ MOPs (Motion OPerators for Houdini) is a set of tools for SideFX Houdini that ar
 ## MINIMUM REQUIREMENTS ##
 
 Houdini 16.5 or higher (any license type)
+MOPs Plus requires Houdini 18.0 or higher (any license type)
 
 # INSTALLATION
 
