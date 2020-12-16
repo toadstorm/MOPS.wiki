@@ -16,7 +16,7 @@ You can try to speed up operations with lots of primitives by enabling "Ignore Z
 If Copy Attributes is enabled, you can also copy any point attributes from the second input points to the packed primitives.  
 
 ## MOPs Assign Mapper *(Plus)*
-See [MOPs Attribute Mapper](https://github.com/toadstorm/MOPS/wiki/Tools#mops-attribute-mapper).
+See [MOPs Attribute Mapper](https://github.com/toadstorm/MOPS/wiki/Tools#mops-attribute-mapper-plus).
 
 ## MOPs Attribute Mapper *(Plus)*
 ![attribute mapper](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/attribute_mapper.gif)
