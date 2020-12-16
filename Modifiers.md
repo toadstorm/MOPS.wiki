@@ -48,7 +48,7 @@ MOPs Delay is technically a solver, so if you see unexpected results, try hittin
 ## MOPs Edit *(Plus)*
 ![delay](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/edit.gif)
 
-MOPs Edit is like the Edit SOP, but for packed primitives. While the regular Edit SOP can transform packed primitives as well as polygon geometry, MOPs Edit can do so *in local space* for each packed primitive. This can be handy for things like set dressing, if you need to quickly make fine adjustments to the transforms of lots of packed primitives at once. You can also switch the dropdown Edit Type to "duplicate", which will create copies of the initial primitive.
+MOPs Edit is like the Edit SOP, but for packed primitives. While the regular Edit SOP can transform packed primitives as well as polygon geometry, MOPs Edit can do so *in local space* for each packed primitive. This can be handy for things like set dressing, if you need to quickly make fine adjustments to the transforms of lots of packed primitives at once. You can also switch the dropdown Edit Type to "duplicate", which will create copies of the selected primitive.
 
 MOPs Edit has its own special handle that you can activate with the Enter key, just like other nodes. To cycle handles, press Y. To commit your changes, press ESC.
 
