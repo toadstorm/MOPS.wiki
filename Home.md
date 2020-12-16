@@ -43,7 +43,7 @@ See [Basics](Basics) for an overview of what MOPs does and how it works.
 ## NODE LIST ##
 The following is a list of all MOPs nodes you can use. For detailed help per-parameter, consult the internal Help page for each node. These links are just for a general usage overview.
 
-**IMPORTANT:** Nodes flagged as "(Plus)" are part of MOPs Plus, the commercial add-on package to MOPs.
+**IMPORTANT:** Nodes flagged as "(Plus)" are part of [MOPs Plus](https://motionoperators.com/info/mopsplus/), the commercial add-on package to MOPs.
 
 ### [Generators](https://github.com/toadstorm/MOPS/wiki/Generators) ###
 Generators create geometry, either polygons or packed primitives ("instances").
