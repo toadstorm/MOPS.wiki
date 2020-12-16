@@ -45,6 +45,13 @@ MOPs Delay offsets existing animation of instances in time, based on the `@mops_
 
 MOPs Delay is technically a solver, so if you see unexpected results, try hitting the "Reset Simulation" button to force the simulation to reload.
 
+## MOPs Edit *(Plus)*
+![delay](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/delay.gif)
+
+MOPs Edit is like the Edit SOP, but for packed primitives. While the regular Edit SOP can transform packed primitives as well as polygon geometry, MOPs Edit can do so *in local space* for each packed primitive. This can be handy for things like set dressing, if you need to quickly make fine adjustments to the transforms of lots of packed primitives at once. You can also switch the dropdown Edit Type to "duplicate", which will create copies of the initial primitive.
+
+MOPs Edit has its own special handle that you can activate with the Enter key, just like other nodes. To cycle handles, press Y. To commit your changes, press ESC.
+
 ## MOPs Move Along Mesh
 ![move along mesh](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/move_along_mesh.gif)
 
