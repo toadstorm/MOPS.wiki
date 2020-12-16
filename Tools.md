@@ -15,6 +15,16 @@ You can try to speed up operations with lots of primitives by enabling "Ignore Z
 
 If Copy Attributes is enabled, you can also copy any point attributes from the second input points to the packed primitives.  
 
+## MOPs Assign Mapper *(Plus)*
+See [MOPs Attribute Mapper](https://github.com/toadstorm/MOPS/wiki/Tools#mops-attribute-mapper).
+
+## MOPs Attribute Mapper *(Plus)*
+![attribute mapper](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/attribute_mapper.gif)
+
+MOPs Attribute Mapper, and its counterpart, MOPs Assign Mapper, are designed to help make it easier to drive complex attributes like colors, texture paths, or instance paths, with simple float attributes (like MOPs Falloff!). Using the included spreadsheet controls, you can generate one or more attributes to assign and configure a number of values for those attributes, each with an accompanying "key" attribute. For example, you could define Cd as 1=red, 2=green, 3=blue, then use MOPs Assign Mapper to look for any numeric attribute on your points or primitives and set the color to red, green, or blue depending on the value of that attribute.
+
+This can make it relatively straightforward to randomize or art direct texture inputs for materials, file instance paths, material assignments, etc. The applied attribute can either be written directly to an attribute of your choice, or applied as a material override (compatible with Mantra, Redshift, and some other third-party render engines).
+
 ## MOPs Extract Attributes
 ![extract attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/extract_attributes.gif)
 
