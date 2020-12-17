@@ -106,7 +106,7 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Curl Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curl-modifier) - Applies curl noise to the position and/or orientation of objects.
 
-[MOPs Curve Toys **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curve-toys) - Applies various deformations to polyline curves.
+[MOPs Curve Toys **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curve-toys-plus) - Applies various deformations to polyline curves.
 
 [MOPs Deintersect **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-deintersect) - Fixes overlaps between packed primitives, while optionally constraining position or orientation (or constraining to a surface geometry or SDF).
 
