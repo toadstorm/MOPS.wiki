@@ -41,7 +41,7 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Trails](https://github.com/toadstorm/MOPS/wiki/Generators#mops-trails) - Generates stable polyline trails from input points or packed primitives, with lots of customization options.
 
-[MOPs Typography **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Generators#mops-typography) - Generates letterforms or processes vector art with easy controls for bevels, chisels, alignment, kerning, and more.
+[MOPs Typography **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Generators#mops-typography-plus) - Generates letterforms or processes vector art with easy controls for bevels, chisels, alignment, kerning, and more.
 
 ### [Falloffs](https://github.com/toadstorm/MOPS/wiki/Falloffs) ###
 Falloffs create or modify the `f@mops_falloff` point attribute, which modulate the effects of Modifiers (and some Generators) downstream.
@@ -85,7 +85,7 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Curve Toys **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curve-toys-plus) - Applies various deformations to polyline curves.
 
-[MOPs Deintersect **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-deintersect) - Fixes overlaps between packed primitives, while optionally constraining position or orientation (or constraining to a surface geometry or SDF).
+[MOPs Deintersect **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-deintersect-plus) - Fixes overlaps between packed primitives, while optionally constraining position or orientation (or constraining to a surface geometry or SDF).
 
 [MOPs Delay](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-delay) - Applies a delay (time-shift) effect to various transform or timing properties of objects.
 
