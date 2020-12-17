@@ -10,30 +10,7 @@ MOPs Plus requires Houdini 18.0 or higher (any license type)
 
 # INSTALLATION
 
-## Step 1: Downloading MOPs
-
-**Option 1 (users who are familiar with Git)**: Navigate to the folder you want to contain MOPs, and from BASH / Git BASH type: git clone https://github.com/toadstorm/MOPS.git
-
-**Option 2 (what's Git?)**: Download the desired release directly from the releases page and extract it to your hard drive or network share.
-
-## Step 2: Configuring Your Environment
-
-**Option 1: Plugin (17.5+ only)** For those of you running Houdini 17.5 or later, you have an option for a much easier install. Simply create a folder inside your Houdini preferences directory (where the houdini.env typically is) called "packages", and place the MOPS.json file from the MOPs download into that folder. Then edit MOPS.json and change the "MOPS" variable to match the install path (the directory that contains "otls", "scripts", etc.).
-
-**Option 2: Edit Houdini.env** You need to add the MOPS root directory to your Houdini environment file. For more information about the Houdini environment file, see this help link. Edit your houdini.env file and create a variable called MOPS that points to the new folder you just extracted MOPs to. The folder you point to should be the one that contains "otls", "scripts", and "toolbar": MOPS="/path/to/MOPS"
-
-Finally, add $MOPS to your HOUDINI_PATH: HOUDINI_PATH=$HOUDINI_PATH;$MOPS;&
-
-If you already have a HOUDINI_PATH defined, you can simply append $MOPS to that existing HOUDINI_PATH. For example, if you're using both MOPs and QLib:
-
-MOPS="/path/to/MOPS"
-QLIB="/path/to/qlib"
-HOUDINI_PATH=$HOUDINI_PATH;$QLIB;$MOPS;&
-Note: On Linux and OSX, use : instead of ; to separate your paths.
-
-It's important that your HOUDINI_PATH always ends in ;&. You can append any other paths you like, but the last path should be &. This will ensure that Houdini's built-in operators work normally.
-
-**Note**: Don't install MOPs inside an existing Houdini scanned directory (such as /documents/houdinixx.x). This may cause problems with shelves and other tools.
+See [Installation](Installation) for install instructions.
 
 ## BASICS ##
 See [Basics](Basics) for an overview of what MOPs does and how it works.
@@ -111,6 +88,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 [MOPs Deintersect **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-deintersect) - Fixes overlaps between packed primitives, while optionally constraining position or orientation (or constraining to a surface geometry or SDF).
 
 [MOPs Delay](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-delay) - Applies a delay (time-shift) effect to various transform or timing properties of objects.
+
+[MOPs Edit **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-edit-plus) - Operates like a standard Edit SOP, but in local space for packed primitives (or points with an orient attribute). Can also duplicate geometry interactively.
 
 [MOPs Move Along Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-mesh) - Pushes objects along a polygon surface.
 
