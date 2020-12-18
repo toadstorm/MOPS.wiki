@@ -1,7 +1,7 @@
 The Tools nodes are a combination of miscellaneous utilities and low-level API nodes that are commonly used inside other MOPs nodes. You can use these low-level nodes to potentially create new MOPs nodes of your own.
 
 ## MOPs Alembic Skeleton *(Plus)*
-![alembic skeleton)(https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/alembic_skeleton.gif)
+![alembic skeleton](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/alembic_skeleton.gif)
 
 MOPs Alembic Skeleton reads the intrinsic attributes of a properly-configured Alembic SOP, and builds a KineFX-compatible skeleton to match. You can use this skeleton, along with properly captured geometry, to quickly pose or animate an Alembic with a transform hierarchy. To use it, first make sure your Alembic SOP is outputting both shape and transform nodes (check the "Create Primitives For" parameter), and that the geometry is packed. Then connect to MOPs Alembic Skeleton; you shouldn't need to modify anything on the node itself. Then connect the two outputs to the matching outputs of a Capture Packed Geometry SOP, and enable "Capture by Attribute." Set the "Skin Attribute" to match the "Xform Path Attribute" on the MOPs Alembic Skeleton (this defaults to `xformpath`). You can then deform this geometry using a Bone Deform SOP, with the original skeleton as the rest (second) input, and the deformed skeleton as the third input.
 
