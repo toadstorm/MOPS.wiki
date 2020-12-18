@@ -112,6 +112,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 ### [Tools](https://github.com/toadstorm/MOPS/wiki/Tools) ###
 These are miscellaneous tools, some of which are low-level nodes intended for use by TDs to create their own new MOPs operators. 
 
+[MOPs Alembic Skeleton **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Tools#mops-alembic-skeleton-plus) - Creates a KineFX-compatible skeleton from an Alembic SOP.
+
 [MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
 
 [MOPs Extract Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-extract-attributes) - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
