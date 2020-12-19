@@ -9,7 +9,8 @@ A very important distinction between MOPs in SOPs and MOPs in DOPs is that SOPs 
 In DOPs, however, every frame is dependent on the frame prior to it; this is the nature of a simulation. If you have a static falloff value of 0.5, your object will find the halfway point between its *current* position and the goal position *on each timestep*. Here's the exact same setup, but using the MOPs Apply Attributes DOP instead of SOP:
 
 ![apply attributes dop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/apply_attrs_example_dops.gif)
-*Apply Attributes in DOPs with a falloff of 0.5. Every frame is solved based on the results from the previous frame.
+
+*Apply Attributes in DOPs with a falloff of 0.5. Every frame is solved based on the results from the previous frame.*
 
 It's very important to remember this distinction! You can't use MOPs DOPs in exactly the same way that you'd use regular MOPs. You'll potentially need to  use a combination of animated goals in SOPs, animated falloff values, and the Activation parameter built into every MOPs DOP to control how and when objects meet their goal transforms.
 
