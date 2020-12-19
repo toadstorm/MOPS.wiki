@@ -116,6 +116,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Apply Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-apply-attributes) - The core API node of MOPs transformations. Applies template point attributes to packed primitives.
 
+[MOPs Collision Geo **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Tools#mops-collision-geo-plus) - Quickly and efficiently creates consistent collision geometry from lots of instances at once, including animated sequences.
+
 [MOPs Extract Attributes](https://github.com/toadstorm/MOPS/wiki/Tools#mops-extract-attributes) - Converts packed primitive intrinsics into template point attributes, usable by the Copy SOP.
 
 [MOPs Index From Attribute](https://github.com/toadstorm/MOPS/wiki/Tools#mops-index-from-attribute) - Converts any point attribute (such as `f@mops_falloff`) into `i@mops_index`, suitable for use as the Template Points for a MOPs Instancer.
