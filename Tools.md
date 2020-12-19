@@ -30,6 +30,17 @@ MOPs Attribute Mapper, and its counterpart, MOPs Assign Mapper, are designed to 
 
 This can make it relatively straightforward to randomize or art direct texture inputs for materials, file instance paths, material assignments, etc. The applied attribute can either be written directly to an attribute of your choice, or applied as a material override (compatible with Mantra, Redshift, and some other third-party render engines).
 
+## MOPs Collision Geo *(Plus)*
+![collision geo](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/collision_geo.gif)
+
+MOPs Collision Geo makes it easy to generate simulation-ready collision geometry for Bullet simulations from packed primitives. It automatically detects objects that are identical to each other and decomposes each unique object into convex hulls only once for quick and consistent performance. It can also detect and convert animated sequences into convex hulls that deform along with the existing animation. The output geometry can be immediately wired into a Packed RBD simulation.
+
+The conversion happens in two stages: first a remesh, then a decomposition using either convex decomposition (default) or tetrahedralization. If you're not seeing enough segments by default, try turning down the Max Concavity parameter. It can help to enable Preview Segments so you can easily distinguish between the generated convex hulls.
+
+Make sure that you're connecting packed primitives to this SOP. If you want to decompose a single object, use the built-in Convex Decomposition SOP instead. This SOP is meant to convert lots of objects at once in a consistent way, or to convert packed sequences or packed Alembics for use in Bullet.
+
+Note that you'll want to enable "Create Convex Hull per Set of Connected Primitives" on the RBD Packed Object DOP for the solver to properly read this collision geometry.
+
 ## MOPs Extract Attributes
 ![extract attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/extract_attributes.gif)
 
