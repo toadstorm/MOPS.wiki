@@ -14,7 +14,7 @@ In DOPs, however, every frame is dependent on the frame prior to it; this is the
 
 *Apply Attributes in DOPs with a falloff of 0.5. Every frame is solved based on the results from the previous frame.*
 
-It's very important to remember this distinction! You can't use MOPs DOPs in exactly the same way that you'd use regular MOPs. You'll potentially need to  use a combination of animated goals in SOPs, animated falloff values, and the Activation parameter built into every MOPs DOP to control how and when objects meet their goal transforms.
+It's very important to remember this distinction! You can't use MOPs DOPs in exactly the same way that you'd use regular MOPs. You'll potentially need to  use a combination of animated goals in SOPs, animated falloff values, and the Activation parameter built into every MOPs DOP to control how and when objects meet their goal transforms. Falloff attributes work in MOPsDOPs the same as they work in SOPs... a value of 1.0 means the full "strength" of the transformation is applied, and a value of 0.0 means no transformation applied. If you need to keyframe the activation of an entire node at once, use the Activation parameter. A value of zero means the node will not be solved on a given timestep.
 
 All of the example images below are derived from the example files included with MOPs+.
 
