@@ -36,3 +36,12 @@ Snapping options ensure that objects will always reach their goals, regardless o
 
 If you don't enable snapping and you're not using the Position/Rotation Update Mode, you might notice that your geometry is *slightly* offset from your goal geometry, often in the Y-direction. This is because of gravity or other forces in your scene. Enabling snapping will fix this.
 
+## Art Directing Tips
+
+In most cases, you're going to want to handle the bulk of your animation in SOPs, then use Apply Attributes and Falloff nodes to blend between goals as needed. You can use multiple Falloff attributes, each with their own associated MOPs Apply Attributes DOP set to use that Falloff attribute, to blend between any number of SOP goals. For example, here's an animation that shatters and reassembles a mirror twice. One goal is rotating around the Y axis, the other around Z. The first falloff (a spherical Shape Falloff setting `mops_falloff`) animates on first, reassembling the shattered pieces to match the Y-axis spinning goal. That falloff is then keyframed off, allowing the mirror to shatter again. A second falloff (a linear Shape Falloff setting `mops_falloff2`) then sweeps in from the side, and the second Apply Attributes DOP (also set to use `mops_falloff2`!) uses this goal. You could, of course, blend these goal transforms in SOPs instead and use a single Apply Attributes DOP to link to them. It's up to you to determine what's easier to work with for your setup.
+
+![apply attributes explode rebuild](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/apply_attributes_explode_rebuild.gif)
+
+*(examples/mopsdops_examples_2.hip)*
+
+For more specific types of motion, such as movement along a path, pseudo-random noise forces, or local transformations over time, the MOPsDOPs Modifiers are often more appropriate, but if you really just need things to get to a specific point in space I highly recommend keyframing in SOPs and then using Apply Attributes to attract your objects to those keyframed goals.
