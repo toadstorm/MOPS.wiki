@@ -24,6 +24,8 @@ MOPs DOPs can be wired pretty much anywhere you'd expect to wire a POP DOP. This
 
 [illustration needed]
 
+All MOPs DOPs have an **Activation** parameter built-in, as well as a **Geometry** parameter. The Activation parameter you might recognize already from other DOP nodes. If the channel value is non-zero, the node will evaluate. If it's zero, it'll be bypassed. You can keyframe or channel reference this parameter to toggle individual nodes at different times of the simulation. The Geometry parameter determines what DOP subdata the node should operate on. In *most* cases, you want to operate on the `Geometry` subdata; this is the visible "stuff" you see on the screen, such as particles, rigid bodies, or Vellum points. However, you may want to use MOPs DOPs on some other subdata... most commonly, the `ConstraintGeometry` subdata that you'd typically find in a Packed RBD or Vellum simulation. For example, if you want to use a MOPs Falloff DOP inside the simulation to affect the `strength` attribute of Vellum constraint primitives, you would want to change the Geometry parameter to `ConstraintGeometry` (and change the Run Over parameter to "Primitives"). 99% of the time, you'll be using either `Geometry` or `ConstraintGeometry` for this parameter. If you're not sure what your targeted subdata is called, check in the Geometry Spreadsheet while in the DOPs context.
+
 ## MOPs Apply Attributes DOP
 
 ![apply attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/apply_attributes.gif)
