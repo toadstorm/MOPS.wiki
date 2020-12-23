@@ -48,12 +48,12 @@ If you don't enable snapping and you're not using the Position/Rotation Update M
 
 Falloffs in MOPs DOPs serve the same purpose as falloffs in SOPs: creating attributes that control the "strength" of another effect. You can create these attributes in SOPs and then read them in DOPs if you like, or, you can use the MOPs DOPs Falloff nodes to create them during a simulation. The main difference between these two approaches is that a Falloff you set in SOPs will not be updated during the simulation unless you do so manually using a Geometry Wrangle or SOP Solver. This means that if you set a radial Falloff on some geometry in SOPs, unless you update during the simulation as mentioned previously, the Falloff will not change, even if geometry is moved around relative to the falloff's center point.
 
-![mops falloff sop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/mops_falloff_sop.gif)
+![mops falloff sop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/mopsdops_falloff_sop.gif)
 *Using a SOP falloff before the simulation. The attribute doesn't update during the simulation, so the falloff never changes.*
 
 Using MOPs DOPs, on the other hand, will update Falloff attributes constantly throughout the simulation. If you don't want this to happen, you have a few options: either use SOPs to do it instead, or keyframe the Activation parameter on the Falloff node so that its value is zero anytime you don't want the attribute updated, or keyframe the Blend parameter (exact values would depend on the Blend Mode you've chosen).
 
-![mops falloff dop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/mops_falloff_dop.gif)
+![mops falloff dop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/mopsdops_falloff_dop.gif)
 *The same falloff shape, but in DOPs. The attribute updates on every timestep as long as the Activation parameter isn't zero.*
 
 Remember that in DOPs, everything you do to change attributes in one frame will affect any frames after it! This means that if you're writing to a single falloff attribute with multiple DOPs in the simulation, the falloff value is going to be constantly overwritten each frame, and that value will carry through to the next timestep. It can sometimes be a safer bet to write to multiple different falloff attributes to ensure that they don't overwrite each other in an unexpected way, and then configure any Modifiers to use the appropriate attribute.
