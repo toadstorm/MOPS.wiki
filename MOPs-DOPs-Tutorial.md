@@ -18,6 +18,12 @@ It's very important to remember this distinction! You can't use MOPs DOPs in exa
 
 All of the example images below are derived from the example files included with MOPs+.
 
+## General Usage Notes
+
+MOPs DOPs can be wired pretty much anywhere you'd expect to wire a POP DOP. This means that you can use them with the RBD Solver, the POP solver, or the Vellum Solver by wiring them to either the Pre-Solve, Post-Solve, or Particle Forces inputs depending on the exact solver you're working with. If you're using one of the self-contained dynamics solvers in SOPs such as the Vellum Solver SOP, you can double-click on the solver and wire any MOPs DOPs to the provided "force_output" Null SOP. Remember that the DOP evaluation order works top to bottom, left to right. You can either wire up MOPs DOPs in a single chain, or you can merge them all into a Merge DOP that then is connected to the appropriate solver input.
+
+[illustration needed]
+
 ## MOPs Apply Attributes DOP
 
 ![apply attributes](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/apply_attributes.gif)
@@ -35,6 +41,18 @@ The first thing you'll want to set up when using Apply Attributes is the Inputs 
 Snapping options ensure that objects will always reach their goals, regardless of collisions or other forces in the scene. Snap by Attribute is the most common method to use here. By default, if this is enabled, once the falloff attribute reaches 1.0 the object will disable collisions and internally switch to the "Position/Rotation" update mode, blending from its current transform to the goal transform over the length of the Snap Time parameter. If you have other strong forces in your scene, you might notice a "hiccup" as the object transitions between these modes. You can try reducing the Snap Time, reducing the strength of these other forces, or adjusting the Snap Ease curve to minimize any visible artifacts.
 
 If you don't enable snapping and you're not using the Position/Rotation Update Mode, you might notice that your geometry is *slightly* offset from your goal geometry, often in the Y-direction. This is because of gravity or other forces in your scene. Enabling snapping will fix this.
+
+## Using Falloffs
+
+Falloffs in MOPs DOPs serve the same purpose as falloffs in SOPs: creating attributes that control the "strength" of another effect. You can create these attributes in SOPs and then read them in DOPs if you like, or, you can use the MOPs DOPs Falloff nodes to create them during a simulation. The main difference between these two approaches is that a Falloff you set in SOPs will not be updated during the simulation unless you do so manually using a Geometry Wrangle or SOP Solver. This means that if you set a radial Falloff on some geometry in SOPs, unless you update during the simulation as mentioned previously, the Falloff will not change, even if geometry is moved around relative to the falloff's center point.
+
+[illustration needed]
+
+Using MOPs DOPs, on the other hand, will update Falloff attributes constantly throughout the simulation. If you don't want this to happen, you have a few options: either use SOPs to do it instead, or keyframe the Activation parameter on the Falloff node so that its value is zero anytime you don't want the attribute updated, or keyframe the Blend parameter (exact values would depend on the Blend Mode you've chosen).
+
+[illustration needed]
+
+Remember that in DOPs, everything you do to change attributes in one frame will affect any frames after it! This means that if you're writing to a single falloff attribute with multiple DOPs in the simulation, the falloff value is going to be constantly overwritten each frame, and that value will carry through to the next timestep. It can sometimes be a safer bet to write to multiple different falloff attributes to ensure that they don't overwrite each other in an unexpected way, and then configure any Modifiers to use the appropriate attribute.
 
 ## Art Directing Tips
 
