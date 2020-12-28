@@ -30,6 +30,8 @@ All MOPs DOPs have an **Activation** parameter built-in, as well as a **Geometry
 
 The RBD Bullet SOP doesn't currently fetch scaling data from packed primitives. This means that if you want to use the RBD Bullet SOP with MOPs DOPs, and you want to scale your geometry at some point, you'll have to do a little hack to get the attributes you need. Instead of using the direct outputs from the RBD Bullet SOP, use a DOP Import SOP to fetch the Geometry data from the DOP network embedded inside the RBD Bullet SOP (`../rbdbulletsolver1/dopnet` by default). You can then run MOPs Extract Attributes to extract the necessary template attributes from the transform intrinsics, and then use MOPs Apply Attributes (match by `name` because `id` is overwritten when you scale RBDs in DOPs!) to apply the simulated transforms to your original pre-sim geometry.
 
+This is also exactly how you'd fetch data from any other RBD simulation in a traditional DOP network and apply it to packed primitives, and you'll see this method used often in the included example files.
+
 ![fetch from bullet sop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/fetch_from_bullet_sop.png)
 
 *In case you're scaling geometry using MOPs DOPs inside an RBD Bullet Solver SOP, you need to manually import the Geometry data and transform it like you would if you were using a regular DOP Network.*
