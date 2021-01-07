@@ -11,7 +11,7 @@ You can preview each band's audio output using the "Preview Band" button associa
 
 The filtering controls under the Processing tab are identical to the CHOPs they're named after (Envelope, Filter, Trigger, Lag, and Area). You can use these to modify the output signal for the bands as a whole; for example, the Filter can be used to smooth out differences in amplitude over time.
 
-Some audio files play nicer with Houdini than others. WAV files are reliable but huge. Most MP3's seem to work, but some of the more exotic codecs out there may result in the audio cutting off early, or not reading at all. If you can't get a signal at all, try hitting the "Original" Audio Preview button and see if the waveform of your audio appears in the Time Slider. If nothing shows up, you might want to try saving your audio file using a different codec.
+Some audio files play nicer with Houdini than others. WAV files are reliable but huge. Most MP3's seem to work, but some of the more exotic codecs out there may result in the audio cutting off early, or not reading at all. Houdini seems to only like reading 16-bit integer audio, which is the standard for "CD quality audio". 24- and 32-bit audio will likely fail to load. If you can't get a signal at all, try hitting the "Original" Audio Preview button and see if the waveform of your audio appears in the Time Slider. If nothing shows up, you might want to try saving your audio file using a different codec, or check to make sure the bit depth is 16-bit.
 
 ## MOPs Combine Falloff
 ![combine falloffs](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/combine_falloffs.gif)
