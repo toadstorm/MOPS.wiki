@@ -26,6 +26,8 @@ Each object you choose to instance has its own set of transform properties, plus
 
 If instancing onto objects, you can use the Copy Attributes parameter to copy objects from your template points onto your instanced MOPs primitives. You can choose where on the source object to instance to via the Distribution Method parameter. To ensure that every available point gets an instance regardless of the Number of Points attribute, enable Flood Mesh.
 
+**Note**: If you're instancing onto a template mesh or points with a changing point count, you need to uncheck "Enable Template Interpolation". This option helps boost performance on template meshes without a changing topology, but it will cause unwanted results on template meshes that do change.
+
 Since the primitives created by the Instancer are typically standard Packed Primitives, you can use them in Packed RBD simulations as-is. If you have multiple streams of primitives, you can use the Name Start Number and ID Start Number options under the Sorting tab to ensure that your objects all have unique `s@name` attributes for simulation.
 
 ## MOPs Subdivider ##
