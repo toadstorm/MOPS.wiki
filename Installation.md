@@ -4,7 +4,7 @@ MOPs is pretty easy to install with the new Packages method. It's *highly recomm
 
 **Option 1 (users who are familiar with Git)**: Navigate to the folder you want to contain MOPs, and from BASH / Git BASH type: git clone https://github.com/toadstorm/MOPS.git
 
-**Option 2 (what's Git?)**: Download the desired release directly from the releases page and extract it to your hard drive or network share.
+**Option 2 (what's Git?)**: Download the desired release directly from the releases page and extract it to your hard drive or network share. It's recommended that you do **not** extract MOPs directly to your existing /houdiniXX.X/ home directory.
 
 ## Step 2: Configuring Your Environment
 
