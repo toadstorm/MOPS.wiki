@@ -93,3 +93,10 @@ The MOPs Delay SOP can be used alongside packed sequences, too! Just enable the 
 ![visualize frame](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/visualize_frame.gif)
 
 MOPs Visualize Frame is a handy tool to quickly visualize the local orientation axes of any packed primitive. It can also visualize the orientations of any other meshes or points that have a `p@orient` attribute, or `v@N` and `v@up` attributes.
+
+## MOPs Waveforms (Plus)
+![waveforms](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/waveforms.gif)
+
+MOPs Waveforms can take any input float attribute or vector component or distance to a point and use it (plus time) as the driver for a periodic waveform function (a sine, square, sawtooth, or triangle wave). The result of the wave function can be used to set or modify the value of any other point attribute. This can be a great starting point for all kinds of looping animations. You can chain and composite multiple waveform functions together to create more complex animations.
+
+If the Fade function is enabled, the waveform can quickly be eased in or out over a given timeframe. This fade can optionally loop as well. 
