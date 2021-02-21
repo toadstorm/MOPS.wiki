@@ -143,6 +143,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Visualize Frame](https://github.com/toadstorm/MOPS/wiki/Tools#mops-visualize-frame) - Visualizes the "up", "normal", and "side" axes of any points with an "orient" attribute.
 
+[MOPs Waveforms **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Tools#mops-waveforms-plus) - Generates or modifies attributes based on periodic waveforms.
+
 ### MOPs DOPs *(Plus)* 
 
 See [MOPsDOPs](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs) for information on the new dynamics nodes for MOPs+.
