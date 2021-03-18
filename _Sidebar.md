@@ -8,6 +8,7 @@
 
 ## MOPs Node Reference
 
+* [Objects](https://github.com/toadstorm/MOPS/wiki/Objects)
 * [Generators](https://github.com/toadstorm/MOPS/wiki/Generators)
 * [Falloffs](https://github.com/toadstorm/MOPS/wiki/Falloffs)
 * [Modifiers](https://github.com/toadstorm/MOPS/wiki/Modifiers)
