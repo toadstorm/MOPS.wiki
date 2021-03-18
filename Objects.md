@@ -1,4 +1,4 @@
-## MOPs Camera Blender
+## MOPs Camera Blender (Plus)
 
 ![blend](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/obj/cam_blend.gif)
 
