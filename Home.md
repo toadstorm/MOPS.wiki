@@ -30,7 +30,7 @@ The following is a list of all MOPs nodes you can use. For detailed help per-par
 ### [Objects](https://github.com/toadstorm/MOPs/wiki/Objects) ###
 These are Object-level nodes that don't fit in with the rest of the SOP-focused toolset.
 
-[MOPs Camera Blender](https://github.com/toadstorm/MOPS/wiki/Objects#mops-camera-blender) - Blends the transforms of multiple cameras together smoothly, and optionally adds camera shake, physics, and composition guides.
+[MOPs Camera Blender **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Objects#mops-camera-blender-plus) - Blends the transforms of multiple cameras together smoothly, and optionally adds camera shake, physics, and composition guides.
 
 ### [Generators](https://github.com/toadstorm/MOPS/wiki/Generators) ###
 Generators create geometry, either polygons or packed primitives ("instances").
