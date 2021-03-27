@@ -99,6 +99,8 @@ MOPs Randomize adds randomness to the transforms (translate, rotate, scale) of y
 
 MOPs Relax applies a "relaxation" algorithm on incoming instances to spread them apart and prevent overlaps. You can optionally provide a surface for the instances to stick to so that they don't end up flying off into space. Relaxation is fairly quick in 2D space (relaxing along a surface or a 2D plane), but even though there's an option to relax in 3D space, be warned that it can be *incredibly* slow.
 
+If you want an accurate and fast alternative to MOPs Relax, try using [MOPs+ Deintersect](https://github.com/toadstorm/MOPS/wiki/Modifiers/mops-deintersect-plus).
+
 ## MOPs Spring Modifier
 ![spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/spring.gif)
 
