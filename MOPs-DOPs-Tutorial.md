@@ -30,15 +30,6 @@ All MOPs DOPs have an **Activation** parameter built-in, as well as a **Geometry
 
 *Using MOPs Falloff inside the Vellum Solver to adjust the `stiffness` of the `ConstraintGeometry` primitives. (examples/vellum_falloff.hip)*
 
-### Important note with RBD Bullet SOP
-
-The RBD Bullet SOP doesn't currently fetch scaling data from packed primitives. This means that if you want to use the RBD Bullet SOP with MOPs DOPs, and you want to scale your geometry at some point, you'll have to do a little hack to get the attributes you need. Instead of using the direct outputs from the RBD Bullet SOP, use a DOP Import SOP to fetch the Geometry data from the DOP network embedded inside the RBD Bullet SOP (`../rbdbulletsolver1/dopnet` by default). You can then run MOPs Extract Attributes to extract the necessary template attributes from the transform intrinsics, and then use MOPs Apply Attributes (match by `name` because `id` is overwritten when you scale RBDs in DOPs!) to apply the simulated transforms to your original pre-sim geometry.
-
-This is also exactly how you'd fetch data from any other RBD simulation in a traditional DOP network and apply it to packed primitives, and you'll see this method used often in the included example files.
-
-![fetch from bullet sop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/fetch_from_bullet_sop.png)
-
-*In case you're scaling geometry using MOPs DOPs inside an RBD Bullet Solver SOP, you need to manually import the Geometry data and transform it like you would if you were using a regular DOP Network.*
 
 ## MOPs Apply Attributes DOP
 
@@ -83,3 +74,25 @@ In most cases, you're going to want to handle the bulk of your animation in SOPs
 *(examples/mopsdops_examples_2.hip)*
 
 For more specific types of motion, such as movement along a path, pseudo-random noise forces, or local transformations over time, the MOPsDOPs Modifiers are often more appropriate, but if you really just need things to get to a specific point in space I highly recommend keyframing in SOPs and then using Apply Attributes to attract your objects to those keyframed goals.
+
+## Sneaky Houdini gotchas
+
+I've tried to smooth over as many fiddly bits of Houdini as possible with MOPs+, but there's always going to be little things that get you. Here's a few common issues you might run into.
+
+### Scaling the RBD Bullet SOP
+
+The RBD Bullet SOP doesn't currently fetch scaling data from packed primitives. This means that if you want to use the RBD Bullet SOP with MOPs DOPs, and you want to scale your geometry at some point, you'll have to do a little hack to get the attributes you need. Instead of using the direct outputs from the RBD Bullet SOP, use a DOP Import SOP to fetch the Geometry data from the DOP network embedded inside the RBD Bullet SOP (`../rbdbulletsolver1/dopnet` by default). You can then run MOPs Extract Attributes to extract the necessary template attributes from the transform intrinsics, and then use MOPs Apply Attributes (match by `name` because `id` is overwritten when you scale RBDs in DOPs!) to apply the simulated transforms to your original pre-sim geometry.
+
+This is also exactly how you'd fetch data from any other RBD simulation in a traditional DOP network and apply it to packed primitives, and you'll see this method used often in the included example files.
+
+![fetch from bullet sop](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/fetch_from_bullet_sop.png)
+
+*In case you're scaling geometry using MOPs DOPs inside an RBD Bullet Solver SOP, you need to manually import the Geometry data and transform it like you would if you were using a regular DOP Network.*
+
+### RBD Bullet SOP and the `orient` attribute
+
+The RBD Bullet Solver SOP doesn't like having an `orient` attribute on your input pieces. You'll likely want to delete it (if it exists) before simulating. This isn't necessary if you're using a traditional DOP network workflow.
+
+### Vellum Constraints and the Vellum Solver SOP
+
+The Vellum Solver SOP scrambles the primitive order of your constraints before the simulation starts. This means that if you're trying to use Falloffs or other MOPs nodes to manipulate constraint attributes, you'll be affecting the wrong constraints unless you create an `id` or `name` attribute on the primitives before the simulation, and then tell any MOPsDOPs nodes to match by that attribute. This isn't necessary if you're using a traditional DOP network workflow.
