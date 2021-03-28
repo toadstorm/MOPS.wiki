@@ -20,3 +20,9 @@ The first thing you'll want to set up when using Apply Attributes is the Inputs 
 
 **Snapping** options ensure that objects will always reach their goals, regardless of collisions or other forces in the scene. **Snap by Attribute** is the most common method to use here. By default, if this is enabled, once the falloff attribute reaches 1.0 the object will disable collisions and internally switch to the "Position/Rotation" update mode, blending from its current transform to the goal transform over the length of the Snap Time parameter. If you have other strong forces in your scene, you might notice a "hiccup" as the object transitions between these modes. You can try reducing the Snap Time, reducing the strength of these other forces, or adjusting the Snap Ease curve to minimize any visible artifacts.
 
+# MOPs Fetch Attributes DOP (Plus)
+
+![fetch attrs](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/nodes/fetch_attrs.gif)
+*(examples/fetch_attr.hip)*
+
+MOPs Fetch Attribute is a convenience node to grab point or primitive attributes from other networks, including SOP networks, and apply them to DOP geometry. Use the Inputs tab to select a SOP node or context geometry, then set the Source and Destination attributes. You can optionally remap the incoming attribute or even use VEXpressions to modify how it's interpreted or assigned. If you're trying to modify constraints in Vellum or RBD, remember to set the "Destination Geometry" parameter to `ConstraintGeometry` and run over primitives instead of points.
