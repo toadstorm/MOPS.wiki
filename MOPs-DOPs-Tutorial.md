@@ -91,7 +91,7 @@ This is also exactly how you'd fetch data from any other RBD simulation in a tra
 
 ### RBD Bullet SOP and the `orient` attribute
 
-The RBD Bullet Solver SOP doesn't like having an `orient` attribute on your input pieces. You'll likely want to delete it (if it exists) before simulating. This isn't necessary if you're using a traditional DOP network workflow.
+The RBD Bullet Solver SOP doesn't like having an `orient` attribute on your input pieces. You'll likely want to delete it (if it exists) before simulating. If you don't, you might see your pieces snap to an unexpected orientation on the first simulation frame. This isn't necessary if you're using a traditional DOP network workflow.
 
 ### Vellum Constraints and the Vellum Solver SOP
 
