@@ -112,7 +112,7 @@ If you want different primitives to have different values for any of these param
 
 ## MOPs Stepper (Plus)
 ![spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/stepper.gif)
-The MOPs+ Stepper snaps the input transforms of packed primitives to fixed increments. You can snap input translate (as shown on the right in the image above), rotate, scale, or any arbitrary float or vector attribute. Falloff attributes can be used to modulate the amount of snapping, per-primitive. If you're snapping rotations, be aware that the Euler rotations being computed here can result in unwanted flipping behavior if the rotation order isn't carefully chosen. If rotations look weird, try different rotate orders and see what works for your scene.
+The MOPs+ Stepper snaps the input transforms of packed primitives to fixed increments. You can snap translate (as shown on the right in the image above), rotate, scale, or any arbitrary float or vector attribute. Falloff attributes can be used to modulate the amount of snapping, per-primitive. If you're snapping rotations, be aware that the Euler rotations being computed here can result in unwanted flipping behavior if the rotation order isn't carefully chosen. If rotations look weird, try different rotate orders and see what works for your scene.
 
 ## MOPs Transform Modifier
 ![transform](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/transform.gif)
