@@ -115,6 +115,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier) - Applies simple spring forces (Hooke's Law) to transforms of MOPs packed primitives.
 
+[MOPs Stepper **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-stepper-plus) - Quantizes input transforms and attributes into discrete "steps".
+
 [MOPs Transform Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-transform-modifier) - Transforms MOPs packed primitives, similar to the Transform SOP.
 
 ### [Tools](https://github.com/toadstorm/MOPS/wiki/Tools) ###
