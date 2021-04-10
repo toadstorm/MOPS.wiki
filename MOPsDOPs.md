@@ -38,3 +38,11 @@ MOPs Move Along Spline DOP has a very similar function to the [MOPs Move Along S
 ![noise modifier](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/nodes/noise_modifier.gif)
 
 MOPs Noise Modifier DOP is the DOP analogue to the [MOPs Noise Modifier SOP](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier). It generates one of several different types of noises and applies them to the position or orientation of objects. If "Affect Rotation" is enabled, the aim direction is based on the direction of movement. You can control how quickly objects adjust to their new orientations via the Aim Weight parameter. For more precise control over the aiming, consider using the [MOPs Aim DOP](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-aim-dop-plus).
+
+# MOPs Roll DOP (Plus)
+
+![roll](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/nodes/roll.gif)
+
+MOPs Roll DOP is a quick and easy way of generating "rolling" behavior for particles. You can use this on POPs, POP Grains, and Vellum Grains interchangeably. MOPs Roll will compute the distance travelled for each particle and calculate the amount of rotation based on the `pscale` attribute, then update the `p@orient` attribute. You can use this to get quick and cheap behavior for particles and debris simulations where RBDs might otherwise be too slow to deal with.
+
+Particles won't roll until they collide with something, unless you uncheck "Wait for Collision". This can be handy if you're doing a more abstract effect where you just need objects to be rolling along their direction of motion, such as with the [MOPs Move Along Spline DOP](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-move-along-spline-dop-plus).
