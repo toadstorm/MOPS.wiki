@@ -39,10 +39,18 @@ MOPs Move Along Spline DOP has a very similar function to the [MOPs Move Along S
 
 MOPs Noise Modifier DOP is the DOP analogue to the [MOPs Noise Modifier SOP](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier). It generates one of several different types of noises and applies them to the position or orientation of objects. If "Affect Rotation" is enabled, the aim direction is based on the direction of movement. You can control how quickly objects adjust to their new orientations via the Aim Weight parameter. For more precise control over the aiming, consider using the [MOPs Aim DOP](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-aim-dop-plus).
 
+# MOPs RBD Runtime Constraints (Plus)
+
+![rbd runtime constraints](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/nodes/rbd_runtime_constraints.gif)
+
+MOPs RBD Runtime Constraints generates constraint primitives on the fly during a Packed RBD simulation. It can work with both the RBD Solver SOP and a typical DOP network setup... just set the RBD Solver Type parameter depending on which setup you're using. It can only create constraints where a *relationship* already exists. The RBD Solver SOP creates these relationships for you, but if you're using a DOP network, you'll need to define these yourself using a Constraint Network DOP with an attached Constraint Relationship DOP such as the Bullet Soft Constraint Relationship DOP. If you've never built RBD constraint relationships by hand before, there's an excellent guide on [CGWiki](https://www.tokeru.com/cgwiki/index.php?title=ConstraintNetworks).
+
+It's possible to vary the attributes of any of the constraints per-primitive using VEXpressions. All attributes of the two points involved in the collision are accessible via `point` VEX functions, and can be used to influence the various constraint properties such as `strength` or `restlength`. See the provided code comments in the VEXpression for details.
+
 # MOPs Roll DOP (Plus)
 
 ![roll](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/nodes/roll.gif)
 
-MOPs Roll DOP is a quick and easy way of generating "rolling" behavior for particles. You can use this on POPs, POP Grains, and Vellum Grains interchangeably. MOPs Roll will compute the distance travelled for each particle and calculate the amount of rotation based on the `pscale` attribute, then update the `p@orient` attribute. You can use this to get quick and cheap behavior for particles and debris simulations where RBDs might otherwise be too slow to deal with.
+MOPs Roll DOP is a quick and easy way of generating "rolling" behavior for particles. You can use this on POPs, POP Grains, and Vellum Grains interchangeably. MOPs Roll will compute the distance travelled for each particle and calculate the amount of rotation based on the `pscale` attribute, then update the `orient` attribute. You can use this to get quick and cheap behavior for particles and debris simulations where RBDs might otherwise be too slow to deal with.
 
 Particles won't roll until they collide with something, unless you uncheck "Wait for Collision". This can be handy if you're doing a more abstract effect where you just need objects to be rolling along their direction of motion, such as with the [MOPs Move Along Spline DOP](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-move-along-spline-dop-plus).
