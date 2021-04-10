@@ -27,7 +27,9 @@ The first thing you'll want to set up when using Apply Attributes is the Inputs 
 ![fetch attrs](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/dops/nodes/fetch_attrs.gif)
 *(examples/fetch_attr.hip)*
 
-MOPs Fetch Attribute is a convenience node to grab point or primitive attributes from other networks, including SOP networks, and apply them to DOP geometry. Use the Inputs tab to select a SOP node or context geometry, then set the Source and Destination attributes. You can optionally remap the incoming attribute or even use VEXpressions to modify how it's interpreted or assigned. If you're trying to modify constraints in Vellum or RBD, remember to set the "Destination Geometry" parameter to `ConstraintGeometry` and run over primitives instead of points.
+MOPs Fetch Attribute is a convenience node to grab point or primitive attributes from other networks, including SOP networks, and apply them to DOP geometry. Use the Inputs tab to select a SOP node or context geometry, then set the Source and Destination attributes. You can optionally remap the incoming attribute or even use VEXpressions to modify how it's interpreted or assigned. 
+
+This node can be really handy for setting RBD or Vellum constraint properties based on Falloffs or other attributes you've animated in SOPs. If you're trying to modify constraints in Vellum or RBD, remember to set the "Destination Geometry" parameter to `ConstraintGeometry` and run over primitives instead of points.
 
 # MOPs Move Along Spline DOP (Plus)
 
