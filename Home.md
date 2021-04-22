@@ -99,6 +99,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Edit **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-edit-plus) - Operates like a standard Edit SOP, but in local space for packed primitives (or points with an orient attribute). Can also duplicate geometry interactively.
 
+[MOPs Magnetize **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-magnetize-plus) - Pushes or pulls objects based on influence points.
+
 [MOPs Move Along Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-mesh) - Pushes objects along a polygon surface.
 
 [MOPs Move Along Spline](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-spline) - Pushes objects along one or more splines (curves).
