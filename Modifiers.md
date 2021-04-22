@@ -52,6 +52,13 @@ MOPs Edit is like the Edit SOP, but for packed primitives. While the regular Edi
 
 MOPs Edit has its own special handle that you can activate with the Enter key, just like other nodes. To cycle handles, press Y. To commit your changes, press ESC.
 
+## MOPs Magnetize *(Plus)*
+![delay](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/magnetize.gif)
+
+MOPs Magnetize pushes or pulls objects towards or away from points in a point cloud. The influence of each point can be set using an optional weight attribute. Objects can optionally be made to aim in the direction of displacement, aiming more towards this vector depending on how much they're being pushed or pulled.
+
+Your Search Distance should always be higher than your Effect Radius in order to avoid visible snapping behavior as objects move in and out of the maximum influence radius of the point cloud. 
+
 ## MOPs Move Along Mesh
 ![move along mesh](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/move_along_mesh.gif)
 
