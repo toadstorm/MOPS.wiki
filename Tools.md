@@ -89,6 +89,8 @@ MOPs Set Sequence Time adjusts the frame/index of a packed disk sequence or Alem
 
 The MOPs Delay SOP can be used alongside packed sequences, too! Just enable the "Do Sequence Delay" parameter.
 
+**Important**: the viewport will lie to you when displaying time offset sequences, especially if you have a lot of instances or unique offsets. You need to unpack to accurately preview in the viewport. Rendering will work correctly without unpacking.
+
 ## MOPs Visualize Frame
 ![visualize frame](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/visualize_frame.gif)
 
