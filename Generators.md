@@ -5,6 +5,8 @@ MOPs Convert "converts" regular Houdini geometry or packed primitives into MOPs 
 
 MOPs Convert has no way of knowing how you want the local axes of your new pieces to be oriented, so if you're trying to make fractured pieces move "outwards" like the above example, you'll want to use [MOPs Reorient](https://github.com/toadstorm/MOPS/wiki/Tools#mops-reorient) on the generated pieces, using the original mesh as the second input.
 
+MOPs Convert, along with the MOPs Instancer, creates packed primitives with a built in `v@rest` attribute that other MOPs nodes can use. This attribute can sometimes be misinterpreted by third-party render engines such as Redshift. If you're noticing renders not looking quite right, try removing the `v@rest` attribute before rendering.
+
 ## MOPs Explode ##
 ![MOPs Explode](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_explode.gif)
 
@@ -29,6 +31,8 @@ If instancing onto objects, you can use the Copy Attributes parameter to copy ob
 **Note**: If you're instancing onto a template mesh or points with a changing point count, you need to uncheck "Enable Template Interpolation". This option helps boost performance on template meshes without a changing topology, but it will cause unwanted results on template meshes that do change.
 
 Since the primitives created by the Instancer are typically standard Packed Primitives, you can use them in Packed RBD simulations as-is. If you have multiple streams of primitives, you can use the Name Start Number and ID Start Number options under the Sorting tab to ensure that your objects all have unique `s@name` attributes for simulation.
+
+The `v@rest` attribute created by the MOPs Instnacer can sometimes be misinterpreted by third-party render engines such as Redshift. If your renders aren't coming out quite right or textures look misplaced, try removing `v@rest` before rendering.
 
 ## MOPs Subdivider ##
 ![MOPs Subdivider](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_subdivider.gif)
