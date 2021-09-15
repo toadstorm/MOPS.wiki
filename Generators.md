@@ -32,7 +32,7 @@ If instancing onto objects, you can use the Copy Attributes parameter to copy ob
 
 Since the primitives created by the Instancer are typically standard Packed Primitives, you can use them in Packed RBD simulations as-is. If you have multiple streams of primitives, you can use the Name Start Number and ID Start Number options under the Sorting tab to ensure that your objects all have unique `s@name` attributes for simulation.
 
-The `v@rest` attribute created by the MOPs Instnacer can sometimes be misinterpreted by third-party render engines such as Redshift. If your renders aren't coming out quite right or textures look misplaced, try removing `v@rest` before rendering.
+The `v@rest` attribute created by the MOPs Instancer can sometimes be misinterpreted by third-party render engines such as Redshift. If your renders aren't coming out quite right or textures look misplaced, try removing `v@rest` before rendering.
 
 ## MOPs Subdivider ##
 ![MOPs Subdivider](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_subdivider.gif)
