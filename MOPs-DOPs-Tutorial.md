@@ -79,6 +79,10 @@ For more specific types of motion, such as movement along a path, pseudo-random 
 
 I've tried to smooth over as many fiddly bits of Houdini as possible with MOPs+, but there's always going to be little things that get you. Here's a few common issues you might run into.
 
+### RBD Pivots
+
+Rigid body simulations in Houdini can alter the pivots of each packed primitive multiple times during the simulation. This will happen on the first solved frame if "Compute Center of Mass" is enabled on your RBD Packed Object, and it can also happen during collisions mid-simulation. This means that if you are trying to use Apply Attributes to tightly match defined positions in SOPs, you could notice an initial "bump" as the pivots are shifted before settling into the correct locations. Disabling "Compute Center of Mass" can often resolve this.
+
 ### Scaling the RBD Bullet SOP
 
 The RBD Bullet SOP doesn't currently fetch scaling data from packed primitives. This means that if you want to use the RBD Bullet SOP with MOPs DOPs, and you want to scale your geometry at some point, you'll have to do a little hack to get the attributes you need. Instead of using the direct outputs from the RBD Bullet SOP, use a DOP Import SOP to fetch the Geometry data from the DOP network embedded inside the RBD Bullet SOP (`../rbdbulletsolver1/dopnet` by default). You can then run MOPs Extract Attributes to extract the necessary template attributes from the transform intrinsics, and then use MOPs Apply Attributes (match by `name` because `id` is overwritten when you scale RBDs in DOPs!) to apply the simulated transforms to your original pre-sim geometry.
