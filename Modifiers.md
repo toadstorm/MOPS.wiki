@@ -57,6 +57,11 @@ MOPs Edit is like the Edit SOP, but for packed primitives. While the regular Edi
 
 MOPs Edit has its own special handle that you can activate with the Enter key, just like other nodes. To cycle handles, press Y. To commit your changes, press ESC.
 
+## MOPs Filter *(Plus)*
+![filter](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/filter.gif)
+
+MOPs Filter applies a temporal filter to the transform attributes of a point or packed primitive. It can additionally filter any float, vector or vector4 attribute. This filtering smooths out animation, removing jittering or other sudden changes. The filter is driven by a simulation, not CHOPs, so it tends to scale well with higher point counts. A higher sample count will filter more samples, generally resulting in smoother motion. The Filter Types are listed roughly in order of how "smooth" they are, with Gauss filtering generally being the most aggressive. Changing the sample count requires resimulating, but you can change the Filter Type instantly.
+
 ## MOPs Magnetize *(Plus)*
 ![magnetize](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/magnetize.gif)
 
