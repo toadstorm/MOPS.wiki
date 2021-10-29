@@ -87,6 +87,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Align](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align) - Moves the pivots of packed primitives relative to their bounding boxes.
 
+[MOPs Clip by Attribute](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-clip-by-attribute) - Smoothly clips geometry at attribute thresholds. Useful for growing or eroding effects.
+
 [MOPs Color Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-color) - Applies a color ramp based on falloff.
 
 [MOPs Curl Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-curl-modifier) - Applies curl noise to the position and/or orientation of objects.
@@ -98,6 +100,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 [MOPs Delay](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-delay) - Applies a delay (time-shift) effect to various transform or timing properties of objects.
 
 [MOPs Edit **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-edit-plus) - Operates like a standard Edit SOP, but in local space for packed primitives (or points with an orient attribute). Can also duplicate geometry interactively.
+
+[MOPs Filter **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-filter-plus) - A temporal filter on point transforms or other attributes. Smooths out jittery movement or attribute changes.
 
 [MOPs Magnetize **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-magnetize-plus) - Pushes or pulls objects based on influence points.
 
