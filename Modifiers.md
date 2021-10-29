@@ -10,6 +10,11 @@ The MOPs Aim Modifier orients copies towards a particular point in space, toward
 
 AKA MOPs Pivot. The MOPs Align Modifier moves the pivots of packed primitives relative to the individual bounding box of each primitive. This pivot adjustment can either be applied as a transformation of the primitive itself, or as an invisible adjustment of the pivot only. You can use this Modifier to ensure that the pivots of objects of different sizes and shapes are all scaling or rotating from the same relative positions. You can also explicitly set a pivot, either in local or world space. This allows for all kinds of interesting transformations with clever pivot use.
 
+## MOPs Clip by Attribute
+![mops clip by attribute](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/clip_by_attribute.gif)
+
+This node smoothly clips (cuts) geometry at a point attribute threshold. This means that if you have a polygon where the bottom points have `@attr=0.0` and the top points have `@attr=1.0`, a threshold value of 0.5 will slice the polygon roughly down the middle. You can animate this threshold to smoothly grow or erode geometry in interesting ways. A built-in noise option can help break up the cut shapes into more organic forms.
+
 ## MOPs Color
 ![mops color](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/color.gif)
 
