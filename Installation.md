@@ -10,6 +10,8 @@ MOPs is pretty easy to install with the new Packages method. It's *highly recomm
 
 **Option 1: Plugin (17.5+ only)** For those of you running Houdini 17.5 or later, you have an option for a much easier install. Simply create a folder inside your Houdini preferences directory (where the houdini.env typically is) called "packages", and place the MOPS.json file from the MOPs download into that folder. Then edit MOPS.json and change the "MOPS" variable to match the MOPs install path (the directory that contains "otls", "scripts", etc.).
 
+**Important**: on Windows, you must change any backslashes to forward slashes when defining the MOPS variable!
+
 **Option 2: Edit Houdini.env** You need to add the MOPS root directory to your Houdini environment file. For more information about the Houdini environment file, see this help link. Edit your houdini.env file and create a variable called MOPS that points to the new folder you just extracted MOPs to. The folder you point to should be the one that contains "otls", "scripts", and "toolbar": MOPS="/path/to/MOPS"
 
 Finally, add $MOPS to your HOUDINI_PATH: HOUDINI_PATH=$HOUDINI_PATH;$MOPS;&
