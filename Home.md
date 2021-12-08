@@ -43,6 +43,8 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-instancer) - Creates and arranges copies of things.
 
+[MOPs Sequencer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-sequencer-plus) - Generates attributes rhythmically using a tracker-like interface.
+
 [MOPs Subdivider](https://github.com/toadstorm/MOPS/wiki/Generators#mops-subdivider) - Divides and rotates polygon faces.
 
 [MOPs Sweep Spline](https://github.com/toadstorm/MOPS/wiki/Generators#mops-sweep-spline) - Turns curves (splines) into polygons, with many output options.
