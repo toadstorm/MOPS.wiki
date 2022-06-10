@@ -21,6 +21,7 @@ See [Basics](Basics) for an overview of what MOPs does and how it works.
 * See [MOPs Tutorial](MOPs-Tutorial) for an in-depth tutorial series on the MOPs system. 
 * The [Houdini Hive Worldwide](https://www.youtube.com/watch?v=irAK6bw_Vnc) presentation has a good overview of what MOPs does, and a number of detailed use cases showcasing various parts of the MOPs system.
 * For information on the new MOPsDOPs system in MOPs Plus, see [MOPsDOPs Tutorial](https://github.com/toadstorm/MOPS/wiki/MOPs-DOPs-Tutorial).
+* For tutorial videos about MOPs Plus tools, see this [YouTube playlist](https://www.youtube.com/playlist?list=PLuKtZuNOak59-fyRmarQ-F_oZQWq1JqFM).
 
 ## NODE LIST ##
 The following is a list of all MOPs nodes you can use. For detailed help per-parameter, consult the internal Help page for each node. These links are just for a general usage overview.
