@@ -103,6 +103,10 @@ MOPs Orient Mesh computes orientation frames on input geometry. It's a little li
 
 For easy "swirling" movement over a mesh, try setting the Compute Method to "N and Up" and enable "Cross Up Vector". This will "wrap" the yellow up vector along the surface of the mesh. You can optionally add curl noise to get more swirly behavior, or enable blurring to soften rough patches.
 
+## MOPs Physics Edit *(Plus)*
+![physics edit](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/physics_edit.gif)
+MOPs Physics Edit allows you to translate, rotate and scale packed primitives, and have other packed primitives collide with them in real time. The object you have selected while in the tool state will be immobilized, and other objects will follow the physics rules you've set up. This works well in conjunction with [MOPs Collision Geo](https://github.com/toadstorm/MOPS/wiki/Tools#mops-collision-geo-plus) to create collider proxy geometry. You can cycle handle types (translate, rotate, scale) by pressing Y while in the tool state.
+
 ## MOPs Pivot
 See [MOPs Align](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align).
 
