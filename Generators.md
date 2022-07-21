@@ -75,4 +75,5 @@ Not all typefaces are created equal. You may notice that some will tolerate beve
 
 ## MOPs Velocity Field *(Plus)* ##
 ![mops typography](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/velocity_field.gif)
+
 MOPs Velocity Field generates velocity fields from polygon meshes or points. The direction of flow is determined by a falloff (or any float) attribute. Flow will move from low values towards higher values. There are options to add "containment" forces as well, to try to keep objects that are pushed through the velocity field near the surface rather than moving inside the object or flying away. In the above example, a Spread Falloff is used to start flow from the right hand, pushed outwards along the rest of the body. You can combine multiple velocity fields together using an optional input and simple compositing options.
