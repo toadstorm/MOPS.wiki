@@ -54,6 +54,8 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Typography **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Generators#mops-typography-plus) - Generates letterforms or processes vector art with easy controls for bevels, chisels, alignment, kerning, and more.
 
+[MOPs Velocity Field **(Plus)**(https://github.com/toadstorm/MOPS/wiki/Generators#mops-velocity-field-plus) - Generate velocity fields based on Falloffs or any float attribute.
+
 ### [Falloffs](https://github.com/toadstorm/MOPS/wiki/Falloffs) ###
 Falloffs create or modify the `f@mops_falloff` point attribute, which modulate the effects of Modifiers (and some Generators) downstream.
 
@@ -115,6 +117,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier) - Applies several kinds of noise to the position and/or orientation of input objects.
 
 [MOPs Orient Mesh](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-orient-mesh) - Generates useful orientation frames on a polygon mesh for use with MOPs Move Along Mesh.
+
+[MOPs Physics Edit **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-physics-edit-plus) - Transform objects with a manipulator handle while colliding with other objects in real-time.
 
 [MOPs Pivot](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align) - AKA MOPs Align.
 
