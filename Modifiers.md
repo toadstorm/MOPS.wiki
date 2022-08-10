@@ -111,6 +111,11 @@ MOPs Physics Edit allows you to translate, rotate and scale packed primitives, a
 ## MOPs Pivot
 See [MOPs Align](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align).
 
+## MOPs Pre/Post-Roll *(Plus)*
+![prepost-roll](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/prepostroll.gif)
+
+MOPs+ Pre/Post-Roll allows you to automatically add pre- or post-roll animation to existing animation. This will analyze the movement at the beginning or end of the given time range, and extend it indefinitely in either direction to create easy handles for use in editorial or elsewhere. You can optionally ease the extended movement so that it gradually speeds up to match the start velocity, or slows down from the end velocity to zero. The individual interpolation of each object can be modulated by a falloff attribute.
+
 ## MOPs Randomize
 ![randomize](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/randomize.gif)
 
