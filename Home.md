@@ -120,6 +120,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Physics Edit **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-physics-edit-plus) - Transform objects with a manipulator handle while colliding with other objects in real-time.
 
+[MOPs Pre/Post-Roll **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-prepost-roll-plus) - Automatically create pre-roll or post-roll animation from existing animation.
+
 [MOPs Pivot](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-align) - AKA MOPs Align.
 
 [MOPs Randomize](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-randomize) - Randomizes transforms and other properties of MOPs packed primitives.
