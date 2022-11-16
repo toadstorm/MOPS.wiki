@@ -39,11 +39,11 @@ This is actually *overriding* your HOUDINI_PATH instead of *appending* to it. To
 
 `HOUDINI_PATH=$HOUDINI_PATH;C:/ProgramData/Redshift/plugins/Houdini/19.5.403;&`
 
-Remember that on Windows you use the semicolon (;) to separate paths in houdini.env. On MacOS and Linux you use colons (:).
+Remember that on Windows you use the semicolon ( ; ) to separate paths in houdini.env. On MacOS and Linux you use colons ( : ).
 
 ### Windows backslashes
 
-Even though Windows paths use backslashes (\), you *must* use forward slashes (/) when typing out paths in Houdini packages.
+Even though Windows paths use backslashes ( \\ ), you *must* use forward slashes ( / ) when typing out paths in Houdini packages.
 
 ### Bad installation directory
 
