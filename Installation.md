@@ -26,3 +26,25 @@ Note: On Linux and OSX, use : instead of ; to separate your paths.
 It's important that your HOUDINI_PATH always ends in ;&. You can append any other paths you like, but the last path should be &. This will ensure that Houdini's built-in operators work normally.
 
 **Note**: Don't install MOPs inside an existing Houdini scanned directory (such as /documents/houdinixx.x). This may cause problems with shelves and other tools.
+
+## Step 3: Troubleshooting
+
+### Houdini.env conflicts
+
+Most problems installing MOPs are caused by a faulty houdini.env file. Many other third-party plugins like Redshift or Arnold will update your houdini.env file for you, but often do it in the wrong way. For example, if your houdini.env file has a line that defines HOUDINI_PATH like the following:
+
+`HOUDINI_PATH=C:/ProgramData/Redshift/plugins/Houdini/19.5.403;&`
+
+This is actually *overriding* your HOUDINI_PATH instead of *appending* to it. To fix this, make sure the HOUDINI_PATH definition starts with $HOUDINI_PATH, like this:
+
+`HOUDINI_PATH=$HOUDINI_PATH;C:/ProgramData/Redshift/plugins/Houdini/19.5.403;&`
+
+Remember that on Windows you use the semicolon (;) to separate paths in houdini.env. On MacOS and Linux you use colons (:).
+
+### Windows backslashes
+
+Even though Windows paths use backslashes (\), you *must* use forward slashes (/) when typing out paths in Houdini packages.
+
+### Bad installation directory
+
+Don't install MOPs directly within another Houdini-related system directory. This means don't put MOPs inside Houdini's install directory, or inside Houdini's preferences directory (where houdini.env and the packages directory are). Installing MOPs to these locations can prevent the package from loading correctly.
