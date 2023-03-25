@@ -66,15 +66,22 @@ Falloffs create or modify the `f@mops_falloff` point attribute, which modulate t
 
 [MOPs Falloff From Attribute](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-falloff-from-attribute) - Remaps an existing attribute (such as `i@id`) into falloff.
 
+[MOPs Infection Falloff **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-infection-falloff-plus) - An "infection" solver that spreads a falloff attribute over neighboring points. Similar to MOPs Spread Falloff, but works on time-dependent geometry with changing point counts.
+
 [MOPs Noise Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-noise-falloff) - Uses various noise patterns to generate falloff.
 
 [MOPs Object Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-object-falloff) - Uses a source SOP (points, geometry, or a volume) to create falloff.
+
+[MOPs Object Falloff Volume **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-object-falloff-volume-plus) - Like MOPs Object Falloff, but for volumes (including fog, vector, and heightfields).
 
 [MOPs Plain Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-plain-falloff) - Generates a single falloff amount to apply evenly.
 
 [MOPs Remap Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-remap-falloff) - Remaps an existing falloff value using range and ramp controls.
 
 [MOPs Shape Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-shape-falloff) - Uses a primitive shape to generate falloff.
+
+[MOPs Shape Falloff Volume **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-shape-falloff-volume-plus) - Like MOPs Shape Falloff, but for volumes (including fog, vector, and heightfields).
+
 
 [MOPs Spline Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-spline-falloff) - Uses a source spline to create falloff, similar to Object Falloff.
 
