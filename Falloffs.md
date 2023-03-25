@@ -26,6 +26,11 @@ Most Falloff nodes contain a MOPs Combine Falloff node inside them, to allow var
 This operator remaps any point attribute into `mops_falloff`, based on a minimum and maximum. By default it will find the min/max of the `i@id` attribute and remap it to `mops_falloff`, but you can use any point attribute. If "Auto Range" is enabled, you may want to delete the Reference Frame expression and provide a static frame to base the minimum and maximum values from, or you may get unexpected results. The above example is using an attribute defined in a Point Wrangle as:
  `@attr = (i@id + @Frame) % @numpt;`
 
+## MOPs Infection Falloff (Plus)
+![infection falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/infection_falloff.gif)
+
+This is similar to MOPs Spread Falloff, but operates as a solver. This means it's effective on deforming or otherwise animated geometry. The speed of infection can be modulated by the Spread Resist parameter, or by a custom resistance attribute. Infection can be started by an existing point attribute or an external point cloud wired into the second input.
+
 ## MOPs Noise Falloff
 ![noise falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_noise.gif)
 
@@ -35,6 +40,11 @@ This operator maps various noise functions into the `mops_falloff` attribute. Yo
 ![object falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_object.gif)
 
 This operator uses the shape of a polygon mesh or a volume primitive to generate `mops_falloff`. The distance from the surface is used to determine the falloff value. The "Area of Influence" parameter determines how the distance is mapped to `mops_falloff`, along with the Remap parameters. If you want to use a curve (spline) to generate falloff, use the MOPs Spline Falloff node.
+
+## MOPs Object Falloff Volume (Plus)
+![object falloff volume](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/volume_object_falloff.gif)
+
+This is similar to MOPs Object Falloff, but applies to volumes. The source object can be any closed polygon object. Object Falloff Volume can apply to scalar fields such as fog volumes, heightfields, or vector volumes like velocity fields. This example shows a box shape with some looping noise, multiplied against a pig head fog volume at 90% blend.
 
 ## MOPs Plain Falloff
 ![plain falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_plain.gif)
@@ -52,6 +62,11 @@ This operator uses a minimum and maximum value, along with a ramp parameter, to 
 ![shape falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_shape.gif)
 
 This operator uses primitive shapes, such as linear gradients, spheres, and cubes, to generate falloff. The built-in transform handle (hint: press Enter in the viewport to activate the handle) to manipulate the noise transform, or use the provided parameters. You can also connect a MOPs Transform Falloff SOP to the second input of this node to use as an additional transform, or to link the transforms of several different falloffs together. To break up the pattern, try using the Noise tab for more organic looks.
+
+## MOPs Shape Falloff Volume (Plus)
+![shape falloff volume](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/volume_shape_falloff.gif)
+
+Similar to MOPs Shape Falloff, but this operates on volumes, including VDBs, heightfields and vector volumes. The resulting falloff mask can be blended with the original volume, or output as a separate volume entirely for use elsewhere. The same noise functions from MOPs Shape Falloff are available here, including looping noise.
 
 ## MOPs Spline Falloff
 ![spline falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_spline.gif)
