@@ -58,6 +58,11 @@ This operator simply binds a single value to the `mops_falloff` parameter of all
 
 This operator uses a minimum and maximum value, along with a ramp parameter, to remap `mops_falloff` into a more desirable range. If "Auto min and max input values" is enabled, the minimum and maximum values of `mops_falloff` will be automatically calculated and used to normalize `mops_falloff` for use with the ramp parameter. The Reference Frame parameter determines which frame the minimum and maximum are calculated on. By default, this frame is equal to the current frame, so it's possible for the range to change over time. This can lead to unexpected results if the upstream `mops_falloff` values are animated. If this happens, try deleting the default `$F` expression on the Reference Frame parameter and pick a constant frame to use, or just determine the Input Min and Max manually.
 
+## MOPs Rig Falloff (Plus)
+![rig falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/rig_falloff.gif)
+
+Rig Falloff generates a linear falloff based on the connectivity between KineFX joints. Pick starting and optionally ending joints, and MOPs will generate a linear falloff from root(s) to tip(s) that you can then adjust with a ramp parameter. Rig Falloff otherwise works like other Falloff nodes in MOPs... in this example, the Rig Falloff is being multiplied against an animated Shape Falloff.
+
 ## MOPs Shape Falloff
 ![shape falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/falloff/falloff_shape.gif)
 
