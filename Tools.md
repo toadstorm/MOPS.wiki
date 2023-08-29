@@ -82,6 +82,11 @@ This SOP is very useful for providing a more accurate orientation for pieces tha
 
 The above example is taking a bunch of cubes fresh out of a MOPs Instancer and reorienting them using a polygon sphere. Translating the primitives along their local Z axis causes them to move in a roughly spherical pattern.
 
+## MOPs Rig Resample *(Plus)*
+![rig-resample](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/rig_resample.gif)
+
+MOPs Rig Resample allows you to seamlessly insert new joints in between existing joints in a KineFX rig. The new joints are automatically skinned either using a cheap distance metric or biharmonic skinning, and any existing animation is preserved.
+
 ## MOPs Set Sequence Time
 ![set sequence time](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/set_sequence_time.gif)
 
