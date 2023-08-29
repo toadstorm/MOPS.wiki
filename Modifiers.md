@@ -128,17 +128,24 @@ MOPs Relax applies a "relaxation" algorithm on incoming instances to spread them
 
 If you want an accurate and fast alternative to MOPs Relax, try using [MOPs+ Deintersect](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-deintersect-plus).
 
+
 ## MOPs Rig Noise *(Plus)* 
 ![rig-noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_noise.gif)
+
 Like the [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier), but for KineFX joints.
+
 
 ## MOPs Rig Spring *(Plus)*
 ![rig-spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_spring.gif)
+
 Like the [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier), but for KineFX joints. 
+
 
 ## MOPs Rig Transform *(Plus)*
 ![rig-transform](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_transform.gif)
+
 Like the [MOPs Transform Modifier](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers#mops-transform-modifier), but for KineFX joints. MOPs Rig Transform can apply procedural transforms in either world space or the local space of each joint.
+
 
 ## MOPs Spring Modifier
 ![spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/spring.gif)
