@@ -45,6 +45,8 @@ Generators create geometry, either polygons or packed primitives ("instances").
 
 [MOPs Instancer](https://github.com/toadstorm/MOPS/wiki/Generators#mops-instancer) - Creates and arranges copies of things.
 
+[MOPs to KineFX **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Generators#mops-to-kinefx-plus) - Creates a KineFX skeleton for packed primitives and binds the primitives to the skeleton.
+
 [MOPs Sequencer **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Generators#mops-sequencer-plus) - Generates attributes rhythmically using a tracker-like interface.
 
 [MOPs Subdivider](https://github.com/toadstorm/MOPS/wiki/Generators#mops-subdivider) - Divides and rotates polygon faces.
@@ -77,6 +79,8 @@ Falloffs create or modify the `f@mops_falloff` point attribute, which modulate t
 [MOPs Plain Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-plain-falloff) - Generates a single falloff amount to apply evenly.
 
 [MOPs Remap Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-remap-falloff) - Remaps an existing falloff value using range and ramp controls.
+
+[MOPs Rig Falloff **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-rig-falloff-plus) - Creates a falloff from start joint(s) to end joint(s) with optional ramp controls.
 
 [MOPs Shape Falloff](https://github.com/toadstorm/MOPS/wiki/Falloffs#mops-shape-falloff) - Uses a primitive shape to generate falloff.
 
@@ -136,6 +140,12 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Relax Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-relax) - Pushes objects apart to try to resolve overlaps.
 
+[MOPs Rig Noise **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-noise-plus) - Like [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier), but for KineFX.
+
+[MOPs Rig Spring **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-spring-plus) - Like [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier), but for KineFX.
+
+[MOPs Rig Transform **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-transform-plus) - Procedurally transforms KineFX joints in local or world space, modulated by a falloff.
+
 [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier) - Applies simple spring forces (Hooke's Law) to transforms of MOPs packed primitives.
 
 [MOPs Stepper **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-stepper-plus) - Quantizes input transforms and attributes into discrete "steps".
@@ -168,6 +178,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 [MOPs Preview Falloff](https://github.com/toadstorm/MOPS/wiki/Tools#mops-preview-falloff) - Previews the `f@mops_falloff` attribute using colored sprites.
 
 [MOPs Reorient](https://github.com/toadstorm/MOPS/wiki/Tools#mops-reorient) - Allows the local rotation axes of MOPs packed primitives to be changed without unpacking or changing the visible orientation.
+
+[MOPs Rig Resample **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Tools#mops-rig-resample-plus) - Seamlessly inserts new joints between existing joints and preserves incoming animation.
 
 [MOPs Set Sequence Time](https://github.com/toadstorm/MOPS/wiki/Tools#mops-set-sequence-time) - Changes the frame index of Packed Disk Sequences or Packed Alembics that were generated via the MOPs Instancer.
 
