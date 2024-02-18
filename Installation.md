@@ -19,7 +19,7 @@ Download the desired release directly from the [releases page](https://github.co
 This is by far the easiest method. First, locate your Houdini preferences directory:
 * **Windows**: %HOME%/houdiniXX.X/
 * **Mac OS**: ~/Preferences/Houdini/XX.X/
-* **Linux**: /home/<username>/houdini
+* **Linux**: /home/[username]/houdini
 
 Next, look for a directory in your preferences directory called "packages". If it doesn't exist, create it. Then place the MOPS.json file from the MOPs download into that package folder. 
 
