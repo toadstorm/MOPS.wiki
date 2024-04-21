@@ -16,6 +16,8 @@ Another little optimization that the MOPs Instancer handles for you is in reduci
 
 *MOPs Instancer automatically interpolates instances over deforming geometry. Behold spiky Crag! Example file: [instancer_spiky_crag.hip](https://github.com/toadstorm/MOPS_wiki_gifs/raw/master/masterclass/part_4/hip/instancer_spiky_crag.hip)*
 
+**Important:** The MOPs Instancer was built before SideFX introduced the Piece Attribute parameter on Copy to Points, as well as the Attribute from Pieces companion SOP. It's still a convenient tool for laying out instances quickly, but it's no longer quite as necessary as it used to be for distributing variants of objects. It's important to remember that you _do not need to use the Instancer_ to work with other MOPs tools! You can use MOPs on any packed primitives or points that you like, whether or not they were created with an Instancer.
+
 ### Indexing
 
 When instancing multiple different objects using the MOPs Instancer, you have a few options for how you want to select what object goes where. The most straightforward method is to select the “Random” indexing mode. This will randomly select which instance is copied to each point. You can adjust the probability of a given instance showing up by scrolling down to the Instance Objects multiparm block and playing with the Probability slider.
