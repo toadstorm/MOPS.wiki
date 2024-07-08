@@ -53,15 +53,6 @@ In this example, Paul and Luiz are being animated via Skeleton Blend SOPs that a
 The MOPs Subdivider subdivides, extrudes and rotates polygon faces based on the f@mops_falloff point attribute. A falloff value of 1.0 means that the associated primitive will subdivide the exact number of times as the Max Subdivisions parameter. The Extrude Strength controls the peak distance of each extrusion, and the Falloff Exponent controls how far each extrusion goes compared to the last.
 
 
-## MOPs Sweep Spline ##
-![mops sweep](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_sweep_spline.gif)
-
-**Note:** Houdini 18 introduced a new Sweep SOP that can do just about everything MOPs Sweep Spline can do, and faster. MOPs Sweep Spline is still being left available in case you prefer the MOPs UI, but it's recommended that you give the new Sweep SOP a try.
-
-MOPs Sweep Spline is an easy way to generate polygon tubes from a backbone polyline and a polygonal cross-section. It has controls to twist and taper the generated tube, and creates normalized UVs for you automatically.
-
-If you notice your swept geometry connecting in strange ways, particularly from the end of the backbone back to the start, try enabling "Carve End" under the "Backbone" tab. 
-
 ## MOPs Trails ##
 ![mops trails](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/mops_trails.gif)
 
