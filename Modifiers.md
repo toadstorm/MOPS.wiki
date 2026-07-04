@@ -135,10 +135,6 @@ Delays the transforms of KineFX joints based on a falloff attribute. You can use
 
 Like the [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier), but for KineFX joints.
 
-## MOPs Rig Resample *(Plus)*
-![rig-resample](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_resample.gif)
-
-Resamples a KineFX joint chain, similar to the Resample SOP, and automatically distributes the skin weights from the original joints.
 
 ## MOPs Rig Spring *(Plus)*
 ![rig-spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_spring.gif)
