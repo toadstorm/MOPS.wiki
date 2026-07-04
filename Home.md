@@ -146,6 +146,8 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [MOPs Relax Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-relax) - Pushes objects apart to try to resolve overlaps.
 
+[MOPs Rig Aim **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-aim-plus) - Aim KineFX joints and their children at a target or targets.
+
 [MOPs Rig Noise **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-noise-plus) - Like [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier), but for KineFX.
 
 [MOPs Rig Spring **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-spring-plus) - Like [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier), but for KineFX.
