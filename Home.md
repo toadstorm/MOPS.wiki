@@ -195,6 +195,8 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 ### [MOPs DOPs](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs) ###
 
+MOPs DOPs are DOP (dynamics) nodes that operate within simulations. These allow you to direct MOPs-like animations and still get collisions and other dynamic interactions.
+
 [MOPs Aim DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-aim-dop-plus) - Orients packed primitives or points towards goal objects, blended by a falloff attribute.
 
 [MOPs Apply Attributes DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-apply-attributes-dop-plus) - Computes forces that translate, rotate, and scale packed primitives or points to match goal transforms.
