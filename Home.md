@@ -16,10 +16,16 @@ See [Installation](Installation) for install instructions.
 See [Basics](Basics) for an overview of what MOPs does and how it works.
 
 ## TUTORIALS ##
+### TEXT ###
 * See [MOPs Tutorial](MOPs-Tutorial) for an in-depth tutorial series on the MOPs system. 
-* The [Houdini Hive Worldwide](https://www.youtube.com/watch?v=irAK6bw_Vnc) presentation has a good overview of what MOPs does, and a number of detailed use cases showcasing various parts of the MOPs system.
-* A complete video introduction to MOPs from Houdini School is available for purchase [here](https://learn.houdini.school/courses/mops-motion-operators-for-houdini/info?utm_campaign=course_card_share&utm_content=course_id%3D83&utm_medium=share&utm_source=kadenze).
 * For information on the new MOPsDOPs system in MOPs Plus, see [MOPsDOPs Tutorial](https://github.com/toadstorm/MOPS/wiki/MOPs-DOPs-Tutorial).
+
+### VIDEO ###
+* The [Houdini Hive Worldwide](https://www.youtube.com/watch?v=irAK6bw_Vnc) presentation has a good overview of what MOPs does, and a number of detailed use cases showcasing various parts of the MOPs system.
+* For a complete introductory course on MOPs, see Houdini School's free tutorial series here:
+    * [Part 1: MOPs Basics](https://www.youtube.com/watch?v=g9eSle9IVjU)
+    * [Part 2: Advanced Setups](https://www.youtube.com/watch?v=J2g0v1k6MBs)
+    * [Part 3: MOPs Math](https://www.youtube.com/watch?v=q_aD6sza6gA)
 * For tutorial videos about MOPs Plus tools, see this [YouTube playlist](https://www.youtube.com/playlist?list=PLuKtZuNOak59-fyRmarQ-F_oZQWq1JqFM).
 
 ## NODE LIST ##
@@ -31,6 +37,8 @@ The following is a list of all MOPs nodes you can use. For detailed help per-par
 These are Object-level nodes that don't fit in with the rest of the SOP-focused toolset.
 
 [MOPs Camera Blender **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Objects#mops-camera-blender-plus) - Blends the transforms of multiple cameras together smoothly, and optionally adds camera shake, physics, and composition guides.
+
+[MOPsCam **(Plus)**]() - A cinematic camera rig based on KineFX.
 
 ### [Generators](https://github.com/toadstorm/MOPS/wiki/Generators) ###
 Generators create geometry, either polygons or packed primitives ("instances").
