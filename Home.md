@@ -152,8 +152,6 @@ Modifiers change transformations or other properties of MOPs packed primitives.
 
 [**MOPs Rig Noise (Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-noise-plus) - Like [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier), but for KineFX.
 
-[**MOPs Rig Resample (Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-resample-plus) - Resamples KineFX joints like the Resample SOP, and distributes the skin weights to the new joints.
-
 [**MOPs Rig Spring (Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-spring-plus) - Like [MOPs Spring Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-spring-modifier), but for KineFX.
 
 [**MOPs Rig Transform (Plus)**](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-rig-transform-plus) - Procedurally transforms KineFX joints in local or world space, modulated by a falloff.
