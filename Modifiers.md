@@ -15,6 +15,8 @@ AKA MOPs Pivot. The MOPs Align Modifier moves the pivots of packed primitives re
 
 This node smoothly clips (cuts) geometry at a point attribute threshold. This means that if you have a polygon where the bottom points have `@attr=0.0` and the top points have `@attr=1.0`, a threshold value of 0.5 will slice the polygon roughly down the middle. You can animate this threshold to smoothly grow or erode geometry in interesting ways. A built-in noise option can help break up the cut shapes into more organic forms.
 
+**Important**: SideFX added this functionality to the Clip SOP in Houdini 21. MOPs Clip by Attribute still works but it is deprecated in favor of SideFX's implementation.
+
 ## MOPs Color
 ![mops color](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/color.gif)
 
