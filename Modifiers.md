@@ -120,6 +120,9 @@ MOPs Relax applies a "relaxation" algorithm on incoming instances to spread them
 
 If you want an accurate and fast alternative to MOPs Relax, try using [MOPs+ Deintersect](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-deintersect-plus).
 
+## MOPs Rig Aim *(Plus)*
+![rig-noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_aim.gif)
+MOPs Rig Aim aims KineFX joints towards a target object or objects. If joint rotation limits are defined, MOPs Rig Aim will respect those limits. MOPs will automatically determine the aim axis of each joint based on their respective child joints, or you can define them manually. Combining this with Rig Falloff can create some really interesting effects!
 
 ## MOPs Rig Noise *(Plus)* 
 ![rig-noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_noise.gif)
