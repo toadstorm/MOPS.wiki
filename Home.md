@@ -195,4 +195,24 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 ### MOPs DOPs *(Plus)* 
 
-See [MOPsDOPs](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs) for information on the new dynamics nodes for MOPs+.
+[MOPs Aim DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-aim-dop-plus) - Orients packed primitives or points towards goal objects, blended by a falloff attribute.
+
+[MOPs Apply Attributes DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-apply-attributes-dop-plus) - Computes forces that translate, rotate, and scale packed primitives or points to match goal transforms.
+
+[MOPs Fetch Attribute DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-fetch-attributes-dop-plus) - Quickly and easily updates attributes in a simulation with values from SOPs.
+
+[MOPs Move Along Spline DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-move-along-spline-dop-plus) - Like [MOPs Move Along Spline](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-move-along-spline), but in a simulation so you get collisions!
+
+[MOPs Noise Modifier DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-noise-modifier-dop-plus) - Applies one of many loopable noise functions to translation, orientation, and/or scale.
+
+[MOPs Runtime RBD Constraints **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-rbd-runtime-constraints-plus) - Generates new Bullet constraints upon collisions between objects. Can create all kinds of interesting compounding effects.
+
+[MOPs Roll DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-roll-dop-plus) - Computes orientation for spherical particles so that they roll or spin like wheels as they move, based on their diameters.
+
+There are also Falloff nodes in DOPs that are otherwise functionally equivalent to their SOP counterparts, except they operate during the simulation instead of in the SOP timeline. This means you can apply Shape falloffs based on the positions of objects *during* the simulation, for example. These Falloffs include: 
+
+* **MOPs Combine Falloffs** - apply a compositing operation to combine two falloff attributes.
+* **MOPs Noise Falloff** - create falloff based on one of several loopable noise functions.
+* **MOPs Object Falloff** - create falloff based on the proximity to an object.
+* **MOPs Plain Falloff** - create a simple one-value falloff on all objects.
+* **MOPs Shape Falloff** - create falloff based on one of several simple position-based functions (linear, spherical, radial, cylindrical, etc).
