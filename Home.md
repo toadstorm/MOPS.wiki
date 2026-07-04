@@ -193,7 +193,7 @@ These are miscellaneous tools, some of which are low-level nodes intended for us
 
 [MOPs Waveforms **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Tools#mops-waveforms-plus) - Generates or modifies attributes based on periodic waveforms.
 
-### MOPs DOPs *(Plus)* 
+### [MOPs DOPs](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs) ###
 
 [MOPs Aim DOP **(Plus)**](https://github.com/toadstorm/MOPS/wiki/MOPsDOPs#mops-aim-dop-plus) - Orients packed primitives or points towards goal objects, blended by a falloff attribute.
 
