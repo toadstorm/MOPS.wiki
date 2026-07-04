@@ -122,13 +122,23 @@ If you want an accurate and fast alternative to MOPs Relax, try using [MOPs+ Dei
 
 ## MOPs Rig Aim *(Plus)*
 ![rig-noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_aim.gif)
+
 MOPs Rig Aim aims KineFX joints towards a target object or objects. If joint rotation limits are defined, MOPs Rig Aim will respect those limits. MOPs will automatically determine the aim axis of each joint based on their respective child joints, or you can define them manually. Combining this with Rig Falloff can create some really interesting effects!
+
+## MOPs Rig Delay *(Plus)*
+![rig-delay](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_delay.gif)
+
+Delays the transforms of KineFX joints based on a falloff attribute. You can use this to create complex secondary motion, by delaying the animation of downstream child joints. Note that this is embedded in MOPs Rig Spring under the Propagation settings.
 
 ## MOPs Rig Noise *(Plus)* 
 ![rig-noise](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_noise.gif)
 
 Like the [MOPs Noise Modifier](https://github.com/toadstorm/MOPS/wiki/Modifiers#mops-noise-modifier), but for KineFX joints.
 
+## MOPs Rig Resample *(Plus)*
+![rig-resample](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_resample.gif)
+
+Resamples a KineFX joint chain, similar to the Resample SOP, and automatically distributes the skin weights from the original joints.
 
 ## MOPs Rig Spring *(Plus)*
 ![rig-spring](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/modifiers/rig_spring.gif)
