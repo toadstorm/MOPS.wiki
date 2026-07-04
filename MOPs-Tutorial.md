@@ -5,5 +5,5 @@
 3. [Part 3: Falloffs and Transform Tweaks](https://github.com/toadstorm/MOPS/wiki/MOPs-Tutorial-3:-Transform-Tweaks-and-Falloffs)
 4. [Part 4: Creating Instances](https://github.com/toadstorm/MOPS/wiki/MOPs-Tutorial-4:-Creating-Instances)
 5. [Part 5: Modifiers](https://github.com/toadstorm/MOPS/wiki/MOPs-Tutorial-5:-Modifiers)
-6. [Part 6: Tools]()
-7. [Part 7: MOPsDOPs]()
+6. Part 6: Tools]
+7. [Part 7: MOPsDOPs](https://github.com/toadstorm/MOPS/wiki/MOPs-DOPs-Tutorial)
