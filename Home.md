@@ -10,7 +10,7 @@ MOPs Plus requires Houdini 19.5 or higher (any license type).
 
 ## INSTALLATION ##
 
-See [Installation](Installation) for install instructions.
+See [the Readme](https://github.com/toadstorm/MOPS) for install instructions.
 
 ## BASICS ##
 See [Basics](Basics) for an overview of what MOPs does and how it works.
