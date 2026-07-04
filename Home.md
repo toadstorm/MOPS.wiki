@@ -38,7 +38,7 @@ These are Object-level nodes that don't fit in with the rest of the SOP-focused 
 
 [MOPs Camera Blender **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Objects#mops-camera-blender-plus) - Blends the transforms of multiple cameras together smoothly, and optionally adds camera shake, physics, and composition guides.
 
-[MOPsCam **(Plus)**]() - A cinematic camera rig based on KineFX.
+[MOPsCam **(Plus)**](https://github.com/toadstorm/MOPS/wiki/Objects#mopscam-plus) - A cinematic camera rig based on KineFX.
 
 ### [Generators](https://github.com/toadstorm/MOPS/wiki/Generators) ###
 Generators create geometry, either polygons or packed primitives ("instances").
