@@ -51,6 +51,8 @@ MOPs Extract Attributes is the complement to Apply Attributes. Extract Attribute
 
 MOPs Index From Attribute creates a point attribute `i@mops_index` that the MOPs Instancer will use by default to determine what instances to place on different points if the "Indexing Mode" of the MOPs Instancer is set to "Point Attribute." It creates this index from any existing attribute via remapping it to a given minimum and maximum range. The defaults remap the `f@mops_falloff` attribute to a range of index integers from 0 to 3. The above example shows seven different instances being copied to points on a line that have an animated falloff generating a `i@mops_index` attribute via this node.
 
+This workflow is made more or less obsolete by the variant attribute workflow for Copy to Points introduced in Houdini 18, but you can still use this method (or others!) with the MOPs Instancer if you prefer.
+
 ## MOPs Neighbors
 ![neighbors](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/neighbors.gif)
 
