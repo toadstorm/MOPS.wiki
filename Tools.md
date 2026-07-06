@@ -92,9 +92,7 @@ MOPs Rig Resample allows you to seamlessly insert new joints in between existing
 ## MOPs Set Sequence Time
 ![set sequence time](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/set_sequence_time.gif)
 
-MOPs Set Sequence Time adjusts the frame/index of a packed disk sequence or Alembic sequence that's been instanced via the MOPs Instancer. You can either use a point attribute or an expression to set the timing. You can also adjust the cycling mode of the sequences; this SOP supports the standard cycle types offered by Packed Disk Sequences (cycle, clamp, mirror and strict) and extends them to work with Alembic sequences as well. It does this with the help of a few point attributes added to your packed primitives: `s@mops_abc_wrap`, `f@mops_abc_start`, and `f@mops_abc_end`.
-
-The MOPs Delay SOP can be used alongside packed sequences, too! Just enable the "Do Sequence Delay" parameter.
+MOPs Set Sequence Time adjusts the timing of a packed disk sequence, Alembic primitive, or file sequence (such as a Redshift packed proxy). You can either use a point attribute or an expression to set the timing. You can also adjust the cycling mode of the sequences; this SOP supports the standard cycle types offered by Packed Disk Sequences (cycle, clamp, mirror and strict) and extends them to work with Alembic sequences and file sequences as well. The MOPs Delay SOP can be used alongside packed sequences, too! Just enable the "Do Sequence Delay" parameter.
 
 **Important**: the viewport will lie to you when displaying time offset sequences, especially if you have a lot of instances or unique offsets. You need to unpack to accurately preview in the viewport. Rendering will work correctly without unpacking.
 
