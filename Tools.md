@@ -66,7 +66,7 @@ MOPs Noise Patterns is the basis for many of the noises used throughout MOPs (th
 ## MOPs Orient Curve
 ![noise patterns](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/orient_curve.gif)
 
-MOPs Orient Curve uses Parallel Transport to compute an orientation frame for each point along a curve. It has built-in controls for twisting as well. It's intended as a more convenient implementation of MOPs Parallel Transport, which outputs vectors instead of an orient quaternion and has no other controls. MOPs Parallel Transport is an implementation of the Parallel Transport algorithm, as described by Entagma in [this tutorial video](https://vimeo.com/251091418). It's a stable way of determining a smooth orientation frame along the length of a curve, without the typical instabilities introduced by animation with the Polyframe SOP.
+MOPs Orient Curve uses the Parallel Transport algorithm to compute an orientation frame for each point along a curve. It has built-in controls for twisting as well. It's a stable way of determining a smooth orientation frame along the length of a curve, without the typical instabilities introduced by animation with the Polyframe SOP. It's an alternative to the later-introduced Orientation Along Curve SOP that SideFX added in Houdini 18. You can read more about the algorithm [here](https://www.toadstorm.com/blog/?p=1168).
 
 ## MOPs Preview Falloff
 ![preview falloff](https://github.com/toadstorm/MOPS_wiki_gifs/blob/master/tools/preview_falloff.gif)
